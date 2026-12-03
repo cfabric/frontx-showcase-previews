@@ -1,0 +1,1 @@
+import{constructFromSymbol}from"./constants.75653e10f67414209023474b03772c2e2b2e488d6dbf844a9078544b56c25725.js";function constructFrom(t,o){return"function"==typeof t?t(o):t&&"object"==typeof t&&constructFromSymbol in t?t[constructFromSymbol](o):t instanceof Date?new t.constructor(o):new Date(o)}export{constructFrom,constructFrom as default};

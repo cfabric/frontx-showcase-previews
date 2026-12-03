@@ -1,0 +1,2 @@
+import{createContext,useContext}from"react";const CompositeListContext=createContext({register:()=>{},unregister:()=>{},subscribeMapChange:()=>()=>{},elementsRef:{current:[]},nextIndexRef:{current:0}});function useCompositeListContext(){return useContext(CompositeListContext)}export{CompositeListContext as C,useCompositeListContext as u};
+export{CompositeListContext as "CompositeListContext",useCompositeListContext as "useCompositeListContext"};

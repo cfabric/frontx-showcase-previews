@@ -1,0 +1,1832 @@
+{
+  "site": {
+    "siteName": "FrontX · Constructor Fabric",
+    "origin": "https://cfabric.github.io/frontx-showcase-previews/pr-18",
+    "indexing": "off",
+    "locale": "en",
+    "home": "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=home",
+    "domainKey": "screen",
+    "routeParam": "route"
+  },
+  "pages": {
+    "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=home": {
+      "address": "/?screen=home",
+      "screen": "home",
+      "route": "/",
+      "title": "Home",
+      "documentTitle": "FrontX · Constructor Fabric",
+      "description": "FrontX is an open-source kit for web applications built from a shell, screen microfrontends and a shared UI kit: templates, docs and live demos.",
+      "indexable": false,
+      "og": {
+        "title": "FrontX · Constructor Fabric",
+        "description": "FrontX is an open-source kit for web applications built from a shell, screen microfrontends and a shared UI kit: templates, docs and live demos.",
+        "url": "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=home",
+        "type": "website",
+        "siteName": "FrontX · Constructor Fabric",
+        "locale": "en",
+        "image": "https://cfabric.github.io/frontx-showcase-previews/pr-18/og-image.png"
+      }
+    },
+    "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=templates": {
+      "address": "/?screen=templates",
+      "screen": "templates",
+      "route": "/",
+      "title": "Templates",
+      "documentTitle": "Templates · FrontX",
+      "description": "FrontX project templates: start an application from the shell, add the MFE workspace or design guardrails, or reuse the templates of this site.",
+      "indexable": false,
+      "og": {
+        "title": "Templates · FrontX",
+        "description": "FrontX project templates: start an application from the shell, add the MFE workspace or design guardrails, or reuse the templates of this site.",
+        "url": "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=templates",
+        "type": "website",
+        "siteName": "FrontX · Constructor Fabric",
+        "locale": "en",
+        "image": "https://cfabric.github.io/frontx-showcase-previews/pr-18/og-image.png"
+      }
+    },
+    "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=templates;route=template-shell": {
+      "address": "/?screen=templates;route=template-shell",
+      "screen": "templates",
+      "route": "/template-shell",
+      "title": "Shell template",
+      "documentTitle": "Shell template · FrontX",
+      "description": "The FrontX shell template: a host application that boots, routes and mounts screen microfrontends, with its key files and how to start.",
+      "indexable": false,
+      "og": {
+        "title": "Shell template · FrontX",
+        "description": "The FrontX shell template: a host application that boots, routes and mounts screen microfrontends, with its key files and how to start.",
+        "url": "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=templates;route=template-shell",
+        "type": "website",
+        "siteName": "FrontX · Constructor Fabric",
+        "locale": "en",
+        "image": "https://cfabric.github.io/frontx-showcase-previews/pr-18/og-image.png"
+      }
+    },
+    "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=templates;route=template-mfe": {
+      "address": "/?screen=templates;route=template-mfe",
+      "screen": "templates",
+      "route": "/template-mfe",
+      "title": "MFE workspace template",
+      "documentTitle": "MFE workspace template · FrontX",
+      "description": "The FrontX MFE workspace template: isolated screen packages with their own build and host bridge, with its key files and next steps.",
+      "indexable": false,
+      "og": {
+        "title": "MFE workspace template · FrontX",
+        "description": "The FrontX MFE workspace template: isolated screen packages with their own build and host bridge, with its key files and next steps.",
+        "url": "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=templates;route=template-mfe",
+        "type": "website",
+        "siteName": "FrontX · Constructor Fabric",
+        "locale": "en",
+        "image": "https://cfabric.github.io/frontx-showcase-previews/pr-18/og-image.png"
+      }
+    },
+    "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=templates;route=template-design-guardrails": {
+      "address": "/?screen=templates;route=template-design-guardrails",
+      "screen": "templates",
+      "route": "/template-design-guardrails",
+      "title": "Design guardrails template",
+      "documentTitle": "Design guardrails template · FrontX",
+      "description": "The FrontX design guardrails template: design rules, a design-defect checker and accessibility checks for people and coding agents.",
+      "indexable": false,
+      "og": {
+        "title": "Design guardrails template · FrontX",
+        "description": "The FrontX design guardrails template: design rules, a design-defect checker and accessibility checks for people and coding agents.",
+        "url": "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=templates;route=template-design-guardrails",
+        "type": "website",
+        "siteName": "FrontX · Constructor Fabric",
+        "locale": "en",
+        "image": "https://cfabric.github.io/frontx-showcase-previews/pr-18/og-image.png"
+      }
+    },
+    "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=templates;route=template-site": {
+      "address": "/?screen=templates;route=template-site",
+      "screen": "templates",
+      "route": "/template-site",
+      "title": "Site sections template",
+      "documentTitle": "Site sections template · FrontX",
+      "description": "The template of this site's own sections: home, templates and docs screens with a content model that also publishes plain text.",
+      "indexable": false,
+      "og": {
+        "title": "Site sections template · FrontX",
+        "description": "The template of this site's own sections: home, templates and docs screens with a content model that also publishes plain text.",
+        "url": "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=templates;route=template-site",
+        "type": "website",
+        "siteName": "FrontX · Constructor Fabric",
+        "locale": "en",
+        "image": "https://cfabric.github.io/frontx-showcase-previews/pr-18/og-image.png"
+      }
+    },
+    "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=templates;route=template-site-meta": {
+      "address": "/?screen=templates;route=template-site-meta",
+      "screen": "templates",
+      "route": "/template-site-meta",
+      "title": "Site metadata template",
+      "documentTitle": "Site metadata template · FrontX",
+      "description": "The site metadata template: head tags, sitemap, robots, llms.txt and plain-text twins generated from each screen's seo block.",
+      "indexable": false,
+      "og": {
+        "title": "Site metadata template · FrontX",
+        "description": "The site metadata template: head tags, sitemap, robots, llms.txt and plain-text twins generated from each screen's seo block.",
+        "url": "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=templates;route=template-site-meta",
+        "type": "website",
+        "siteName": "FrontX · Constructor Fabric",
+        "locale": "en",
+        "image": "https://cfabric.github.io/frontx-showcase-previews/pr-18/og-image.png"
+      }
+    },
+    "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=templates;route=template-site-brand": {
+      "address": "/?screen=templates;route=template-site-brand",
+      "screen": "templates",
+      "route": "/template-site-brand",
+      "title": "Site brand template",
+      "documentTitle": "Site brand template · FrontX",
+      "description": "The site brand template: brand token values over the UI kit from one record, the typeface, a document entry and a brand check.",
+      "indexable": false,
+      "og": {
+        "title": "Site brand template · FrontX",
+        "description": "The site brand template: brand token values over the UI kit from one record, the typeface, a document entry and a brand check.",
+        "url": "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=templates;route=template-site-brand",
+        "type": "website",
+        "siteName": "FrontX · Constructor Fabric",
+        "locale": "en",
+        "image": "https://cfabric.github.io/frontx-showcase-previews/pr-18/og-image.png"
+      }
+    },
+    "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=templates;route=template-site-blocks": {
+      "address": "/?screen=templates;route=template-site-blocks",
+      "screen": "templates",
+      "route": "/template-site-blocks",
+      "title": "Site blocks template",
+      "documentTitle": "Site blocks template · FrontX",
+      "description": "The site blocks template: section-level compositions of UI kit components on layout tokens, with a showcase screen for every block.",
+      "indexable": false,
+      "og": {
+        "title": "Site blocks template · FrontX",
+        "description": "The site blocks template: section-level compositions of UI kit components on layout tokens, with a showcase screen for every block.",
+        "url": "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=templates;route=template-site-blocks",
+        "type": "website",
+        "siteName": "FrontX · Constructor Fabric",
+        "locale": "en",
+        "image": "https://cfabric.github.io/frontx-showcase-previews/pr-18/og-image.png"
+      }
+    },
+    "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=templates;route=template-catalogue": {
+      "address": "/?screen=templates;route=template-catalogue",
+      "screen": "templates",
+      "route": "/template-catalogue",
+      "title": "UI kit catalogue template",
+      "documentTitle": "UI kit catalogue template · FrontX",
+      "description": "The UI kit catalogue template: a page per @gears-frontx/ui-kit component with its example, its source and how to install it.",
+      "indexable": false,
+      "og": {
+        "title": "UI kit catalogue template · FrontX",
+        "description": "The UI kit catalogue template: a page per @gears-frontx/ui-kit component with its example, its source and how to install it.",
+        "url": "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=templates;route=template-catalogue",
+        "type": "website",
+        "siteName": "FrontX · Constructor Fabric",
+        "locale": "en",
+        "image": "https://cfabric.github.io/frontx-showcase-previews/pr-18/og-image.png"
+      }
+    },
+    "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=templates;route=template-inbox": {
+      "address": "/?screen=templates;route=template-inbox",
+      "screen": "templates",
+      "route": "/template-inbox",
+      "title": "Inbox template",
+      "documentTitle": "Inbox template · FrontX",
+      "description": "The inbox demo template: contacts, dashboard, chat and mail screens built from the UI kit with mocked API services.",
+      "indexable": false,
+      "og": {
+        "title": "Inbox template · FrontX",
+        "description": "The inbox demo template: contacts, dashboard, chat and mail screens built from the UI kit with mocked API services.",
+        "url": "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=templates;route=template-inbox",
+        "type": "website",
+        "siteName": "FrontX · Constructor Fabric",
+        "locale": "en",
+        "image": "https://cfabric.github.io/frontx-showcase-previews/pr-18/og-image.png"
+      }
+    },
+    "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=templates;route=template-mfe-demo": {
+      "address": "/?screen=templates;route=template-mfe-demo",
+      "screen": "templates",
+      "route": "/template-mfe-demo",
+      "title": "MFE mechanics demo template",
+      "documentTitle": "MFE mechanics demo template · FrontX",
+      "description": "The MFE mechanics demo template: screens and widget packages that show the bridge, actions and a nested extension domain.",
+      "indexable": false,
+      "og": {
+        "title": "MFE mechanics demo template · FrontX",
+        "description": "The MFE mechanics demo template: screens and widget packages that show the bridge, actions and a nested extension domain.",
+        "url": "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=templates;route=template-mfe-demo",
+        "type": "website",
+        "siteName": "FrontX · Constructor Fabric",
+        "locale": "en",
+        "image": "https://cfabric.github.io/frontx-showcase-previews/pr-18/og-image.png"
+      }
+    },
+    "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=templates;route=template-calendar-demo": {
+      "address": "/?screen=templates;route=template-calendar-demo",
+      "screen": "templates",
+      "route": "/template-calendar-demo",
+      "title": "Calendar demo template",
+      "documentTitle": "Calendar demo template · FrontX",
+      "description": "The calendar demo template: a calendar screen in the demos menu, a placeholder page built from ui-kit components while a calendar kit is in development.",
+      "indexable": false,
+      "og": {
+        "title": "Calendar demo template · FrontX",
+        "description": "The calendar demo template: a calendar screen in the demos menu, a placeholder page built from ui-kit components while a calendar kit is in development.",
+        "url": "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=templates;route=template-calendar-demo",
+        "type": "website",
+        "siteName": "FrontX · Constructor Fabric",
+        "locale": "en",
+        "image": "https://cfabric.github.io/frontx-showcase-previews/pr-18/og-image.png"
+      }
+    },
+    "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue": {
+      "address": "/?screen=catalogue",
+      "screen": "catalogue",
+      "route": "/",
+      "title": "UI Kit",
+      "documentTitle": "UI Kit · FrontX",
+      "description": "Catalogue of @gears-frontx/ui-kit: live examples of all 73 components and the design token foundations, grouped and searchable.",
+      "indexable": false,
+      "og": {
+        "title": "UI Kit · FrontX",
+        "description": "Catalogue of @gears-frontx/ui-kit: live examples of all 73 components and the design token foundations, grouped and searchable.",
+        "url": "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue",
+        "type": "website",
+        "siteName": "FrontX · Constructor Fabric",
+        "locale": "en",
+        "image": "https://cfabric.github.io/frontx-showcase-previews/pr-18/og-image.png"
+      }
+    },
+    "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/accordion": {
+      "address": "/?screen=catalogue;route=components/accordion",
+      "screen": "catalogue",
+      "route": "/components/accordion",
+      "title": "Accordion",
+      "documentTitle": "Accordion · FrontX",
+      "description": "Accordion examples: stacked section headers that expand to show their content, one section at a time by default or several with multiple.",
+      "indexable": false,
+      "og": {
+        "title": "Accordion · FrontX",
+        "description": "Accordion examples: stacked section headers that expand to show their content, one section at a time by default or several with multiple.",
+        "url": "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/accordion",
+        "type": "website",
+        "siteName": "FrontX · Constructor Fabric",
+        "locale": "en",
+        "image": "https://cfabric.github.io/frontx-showcase-previews/pr-18/og-image.png"
+      }
+    },
+    "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/alert": {
+      "address": "/?screen=catalogue;route=components/alert",
+      "screen": "catalogue",
+      "route": "/components/alert",
+      "title": "Alert",
+      "documentTitle": "Alert · FrontX",
+      "description": "Alert examples: a page-level status message that sits in the flow of the page, with a title, a description, an optional icon and an action.",
+      "indexable": false,
+      "og": {
+        "title": "Alert · FrontX",
+        "description": "Alert examples: a page-level status message that sits in the flow of the page, with a title, a description, an optional icon and an action.",
+        "url": "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/alert",
+        "type": "website",
+        "siteName": "FrontX · Constructor Fabric",
+        "locale": "en",
+        "image": "https://cfabric.github.io/frontx-showcase-previews/pr-18/og-image.png"
+      }
+    },
+    "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/alert-dialog": {
+      "address": "/?screen=catalogue;route=components/alert-dialog",
+      "screen": "catalogue",
+      "route": "/components/alert-dialog",
+      "title": "Alert Dialog",
+      "documentTitle": "Alert Dialog · FrontX",
+      "description": "Alert Dialog examples: a modal confirmation that blocks the page until the user explicitly confirms or cancels, never closing on outside press.",
+      "indexable": false,
+      "og": {
+        "title": "Alert Dialog · FrontX",
+        "description": "Alert Dialog examples: a modal confirmation that blocks the page until the user explicitly confirms or cancels, never closing on outside press.",
+        "url": "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/alert-dialog",
+        "type": "website",
+        "siteName": "FrontX · Constructor Fabric",
+        "locale": "en",
+        "image": "https://cfabric.github.io/frontx-showcase-previews/pr-18/og-image.png"
+      }
+    },
+    "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/aspect-ratio": {
+      "address": "/?screen=catalogue;route=components/aspect-ratio",
+      "screen": "catalogue",
+      "route": "/components/aspect-ratio",
+      "title": "Aspect Ratio",
+      "documentTitle": "Aspect Ratio · FrontX",
+      "description": "Aspect Ratio examples: a box held at a fixed width-to-height ratio so the layout around it does not shift while its content loads.",
+      "indexable": false,
+      "og": {
+        "title": "Aspect Ratio · FrontX",
+        "description": "Aspect Ratio examples: a box held at a fixed width-to-height ratio so the layout around it does not shift while its content loads.",
+        "url": "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/aspect-ratio",
+        "type": "website",
+        "siteName": "FrontX · Constructor Fabric",
+        "locale": "en",
+        "image": "https://cfabric.github.io/frontx-showcase-previews/pr-18/og-image.png"
+      }
+    },
+    "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/attachment": {
+      "address": "/?screen=catalogue;route=components/attachment",
+      "screen": "catalogue",
+      "route": "/components/attachment",
+      "title": "Attachment",
+      "documentTitle": "Attachment · FrontX",
+      "description": "Attachment examples: one file or image shown as a compact card with a preview, its name and details, its upload state and its actions.",
+      "indexable": false,
+      "og": {
+        "title": "Attachment · FrontX",
+        "description": "Attachment examples: one file or image shown as a compact card with a preview, its name and details, its upload state and its actions.",
+        "url": "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/attachment",
+        "type": "website",
+        "siteName": "FrontX · Constructor Fabric",
+        "locale": "en",
+        "image": "https://cfabric.github.io/frontx-showcase-previews/pr-18/og-image.png"
+      }
+    },
+    "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/avatar": {
+      "address": "/?screen=catalogue;route=components/avatar",
+      "screen": "catalogue",
+      "route": "/components/avatar",
+      "title": "Avatar",
+      "documentTitle": "Avatar · FrontX",
+      "description": "Avatar examples: a person's or account's picture in a fixed-size circle with a fallback, a status badge, sizes, tones and stacked groups.",
+      "indexable": false,
+      "og": {
+        "title": "Avatar · FrontX",
+        "description": "Avatar examples: a person's or account's picture in a fixed-size circle with a fallback, a status badge, sizes, tones and stacked groups.",
+        "url": "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/avatar",
+        "type": "website",
+        "siteName": "FrontX · Constructor Fabric",
+        "locale": "en",
+        "image": "https://cfabric.github.io/frontx-showcase-previews/pr-18/og-image.png"
+      }
+    },
+    "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/badge": {
+      "address": "/?screen=catalogue;route=components/badge",
+      "screen": "catalogue",
+      "route": "/components/badge",
+      "title": "Badge",
+      "documentTitle": "Badge · FrontX",
+      "description": "Badge examples: a short static inline label in a compact pill, such as a count, a category tag or a status word, in paint and tone variants.",
+      "indexable": false,
+      "og": {
+        "title": "Badge · FrontX",
+        "description": "Badge examples: a short static inline label in a compact pill, such as a count, a category tag or a status word, in paint and tone variants.",
+        "url": "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/badge",
+        "type": "website",
+        "siteName": "FrontX · Constructor Fabric",
+        "locale": "en",
+        "image": "https://cfabric.github.io/frontx-showcase-previews/pr-18/og-image.png"
+      }
+    },
+    "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/breadcrumb": {
+      "address": "/?screen=catalogue;route=components/breadcrumb",
+      "screen": "catalogue",
+      "route": "/components/breadcrumb",
+      "title": "Breadcrumb",
+      "documentTitle": "Breadcrumb · FrontX",
+      "description": "Breadcrumb examples: a trail of ancestor links that shows where the current page sits in a hierarchy, ending in the current page.",
+      "indexable": false,
+      "og": {
+        "title": "Breadcrumb · FrontX",
+        "description": "Breadcrumb examples: a trail of ancestor links that shows where the current page sits in a hierarchy, ending in the current page.",
+        "url": "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/breadcrumb",
+        "type": "website",
+        "siteName": "FrontX · Constructor Fabric",
+        "locale": "en",
+        "image": "https://cfabric.github.io/frontx-showcase-previews/pr-18/og-image.png"
+      }
+    },
+    "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/bubble": {
+      "address": "/?screen=catalogue;route=components/bubble",
+      "screen": "catalogue",
+      "route": "/components/bubble",
+      "title": "Bubble",
+      "documentTitle": "Bubble · FrontX",
+      "description": "Bubble examples: one conversational turn framed as a speech bubble, with variants and alignment that mark which side of the chat it came from.",
+      "indexable": false,
+      "og": {
+        "title": "Bubble · FrontX",
+        "description": "Bubble examples: one conversational turn framed as a speech bubble, with variants and alignment that mark which side of the chat it came from.",
+        "url": "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/bubble",
+        "type": "website",
+        "siteName": "FrontX · Constructor Fabric",
+        "locale": "en",
+        "image": "https://cfabric.github.io/frontx-showcase-previews/pr-18/og-image.png"
+      }
+    },
+    "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/button": {
+      "address": "/?screen=catalogue;route=components/button",
+      "screen": "catalogue",
+      "route": "/components/button",
+      "title": "Button",
+      "documentTitle": "Button · FrontX",
+      "description": "Button examples: an action button in its variants and sizes, with icon-only, loading and disabled states.",
+      "indexable": false,
+      "og": {
+        "title": "Button · FrontX",
+        "description": "Button examples: an action button in its variants and sizes, with icon-only, loading and disabled states.",
+        "url": "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/button",
+        "type": "website",
+        "siteName": "FrontX · Constructor Fabric",
+        "locale": "en",
+        "image": "https://cfabric.github.io/frontx-showcase-previews/pr-18/og-image.png"
+      }
+    },
+    "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/button-group": {
+      "address": "/?screen=catalogue;route=components/button-group",
+      "screen": "catalogue",
+      "route": "/components/button-group",
+      "title": "Button Group",
+      "documentTitle": "Button Group · FrontX",
+      "description": "Button Group examples: adjacent buttons and controls joined into one strip with shared outer corners and collapsed inner borders.",
+      "indexable": false,
+      "og": {
+        "title": "Button Group · FrontX",
+        "description": "Button Group examples: adjacent buttons and controls joined into one strip with shared outer corners and collapsed inner borders.",
+        "url": "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/button-group",
+        "type": "website",
+        "siteName": "FrontX · Constructor Fabric",
+        "locale": "en",
+        "image": "https://cfabric.github.io/frontx-showcase-previews/pr-18/og-image.png"
+      }
+    },
+    "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/calendar": {
+      "address": "/?screen=catalogue;route=components/calendar",
+      "screen": "catalogue",
+      "route": "/components/calendar",
+      "title": "Calendar",
+      "documentTitle": "Calendar · FrontX",
+      "description": "Calendar examples: inline month grids for picking one day, several days or a date range.",
+      "indexable": false,
+      "og": {
+        "title": "Calendar · FrontX",
+        "description": "Calendar examples: inline month grids for picking one day, several days or a date range.",
+        "url": "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/calendar",
+        "type": "website",
+        "siteName": "FrontX · Constructor Fabric",
+        "locale": "en",
+        "image": "https://cfabric.github.io/frontx-showcase-previews/pr-18/og-image.png"
+      }
+    },
+    "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/card": {
+      "address": "/?screen=catalogue;route=components/card",
+      "screen": "catalogue",
+      "route": "/components/card",
+      "title": "Card",
+      "documentTitle": "Card · FrontX",
+      "description": "Card examples: one self-contained unit of related content and its actions on a flat bordered surface, with header, content and footer.",
+      "indexable": false,
+      "og": {
+        "title": "Card · FrontX",
+        "description": "Card examples: one self-contained unit of related content and its actions on a flat bordered surface, with header, content and footer.",
+        "url": "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/card",
+        "type": "website",
+        "siteName": "FrontX · Constructor Fabric",
+        "locale": "en",
+        "image": "https://cfabric.github.io/frontx-showcase-previews/pr-18/og-image.png"
+      }
+    },
+    "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/carousel": {
+      "address": "/?screen=catalogue;route=components/carousel",
+      "screen": "catalogue",
+      "route": "/components/carousel",
+      "title": "Carousel",
+      "documentTitle": "Carousel · FrontX",
+      "description": "Carousel examples: a set of slides shown one viewport at a time, with previous and next controls to step through them.",
+      "indexable": false,
+      "og": {
+        "title": "Carousel · FrontX",
+        "description": "Carousel examples: a set of slides shown one viewport at a time, with previous and next controls to step through them.",
+        "url": "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/carousel",
+        "type": "website",
+        "siteName": "FrontX · Constructor Fabric",
+        "locale": "en",
+        "image": "https://cfabric.github.io/frontx-showcase-previews/pr-18/og-image.png"
+      }
+    },
+    "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/chart": {
+      "address": "/?screen=catalogue;route=components/chart",
+      "screen": "catalogue",
+      "route": "/components/chart",
+      "title": "Chart",
+      "documentTitle": "Chart · FrontX",
+      "description": "Chart examples: themeable Recharts charts with a shared container, tooltip and legend, colored from a per-chart configuration.",
+      "indexable": false,
+      "og": {
+        "title": "Chart · FrontX",
+        "description": "Chart examples: themeable Recharts charts with a shared container, tooltip and legend, colored from a per-chart configuration.",
+        "url": "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/chart",
+        "type": "website",
+        "siteName": "FrontX · Constructor Fabric",
+        "locale": "en",
+        "image": "https://cfabric.github.io/frontx-showcase-previews/pr-18/og-image.png"
+      }
+    },
+    "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/checkbox": {
+      "address": "/?screen=catalogue;route=components/checkbox",
+      "screen": "catalogue",
+      "route": "/components/checkbox",
+      "title": "Checkbox",
+      "documentTitle": "Checkbox · FrontX",
+      "description": "Checkbox examples: a tick box that opts in or out of one independent option, with labels, descriptions and disabled states.",
+      "indexable": false,
+      "og": {
+        "title": "Checkbox · FrontX",
+        "description": "Checkbox examples: a tick box that opts in or out of one independent option, with labels, descriptions and disabled states.",
+        "url": "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/checkbox",
+        "type": "website",
+        "siteName": "FrontX · Constructor Fabric",
+        "locale": "en",
+        "image": "https://cfabric.github.io/frontx-showcase-previews/pr-18/og-image.png"
+      }
+    },
+    "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/code-block": {
+      "address": "/?screen=catalogue;route=components/code-block",
+      "screen": "catalogue",
+      "route": "/components/code-block",
+      "title": "Code Block",
+      "documentTitle": "Code Block · FrontX",
+      "description": "Code Block examples: source code and commands in a titled frame with a copy button, line numbers, diff lines, wrapping and a destructive variant.",
+      "indexable": false,
+      "og": {
+        "title": "Code Block · FrontX",
+        "description": "Code Block examples: source code and commands in a titled frame with a copy button, line numbers, diff lines, wrapping and a destructive variant.",
+        "url": "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/code-block",
+        "type": "website",
+        "siteName": "FrontX · Constructor Fabric",
+        "locale": "en",
+        "image": "https://cfabric.github.io/frontx-showcase-previews/pr-18/og-image.png"
+      }
+    },
+    "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/collapsible": {
+      "address": "/?screen=catalogue;route=components/collapsible",
+      "screen": "catalogue",
+      "route": "/components/collapsible",
+      "title": "Collapsible",
+      "documentTitle": "Collapsible · FrontX",
+      "description": "Collapsible examples: one section of content the user shows or hides in place from a trigger.",
+      "indexable": false,
+      "og": {
+        "title": "Collapsible · FrontX",
+        "description": "Collapsible examples: one section of content the user shows or hides in place from a trigger.",
+        "url": "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/collapsible",
+        "type": "website",
+        "siteName": "FrontX · Constructor Fabric",
+        "locale": "en",
+        "image": "https://cfabric.github.io/frontx-showcase-previews/pr-18/og-image.png"
+      }
+    },
+    "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/combobox": {
+      "address": "/?screen=catalogue;route=components/combobox",
+      "screen": "catalogue",
+      "route": "/components/combobox",
+      "title": "Combobox",
+      "documentTitle": "Combobox · FrontX",
+      "description": "Combobox examples: a text field with a filterable list of items that narrows as the user types, for picking one value or several.",
+      "indexable": false,
+      "og": {
+        "title": "Combobox · FrontX",
+        "description": "Combobox examples: a text field with a filterable list of items that narrows as the user types, for picking one value or several.",
+        "url": "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/combobox",
+        "type": "website",
+        "siteName": "FrontX · Constructor Fabric",
+        "locale": "en",
+        "image": "https://cfabric.github.io/frontx-showcase-previews/pr-18/og-image.png"
+      }
+    },
+    "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/command": {
+      "address": "/?screen=catalogue;route=components/command",
+      "screen": "catalogue",
+      "route": "/components/command",
+      "title": "Command",
+      "documentTitle": "Command · FrontX",
+      "description": "Command examples: a searchable, keyboard-navigable list of commands that filters and ranks its items by what the user types.",
+      "indexable": false,
+      "og": {
+        "title": "Command · FrontX",
+        "description": "Command examples: a searchable, keyboard-navigable list of commands that filters and ranks its items by what the user types.",
+        "url": "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/command",
+        "type": "website",
+        "siteName": "FrontX · Constructor Fabric",
+        "locale": "en",
+        "image": "https://cfabric.github.io/frontx-showcase-previews/pr-18/og-image.png"
+      }
+    },
+    "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/context-menu": {
+      "address": "/?screen=catalogue;route=components/context-menu",
+      "screen": "catalogue",
+      "route": "/components/context-menu",
+      "title": "Context Menu",
+      "documentTitle": "Context Menu · FrontX",
+      "description": "Context Menu examples: a menu of actions that an area of the page opens on right click or long press.",
+      "indexable": false,
+      "og": {
+        "title": "Context Menu · FrontX",
+        "description": "Context Menu examples: a menu of actions that an area of the page opens on right click or long press.",
+        "url": "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/context-menu",
+        "type": "website",
+        "siteName": "FrontX · Constructor Fabric",
+        "locale": "en",
+        "image": "https://cfabric.github.io/frontx-showcase-previews/pr-18/og-image.png"
+      }
+    },
+    "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/data-grid": {
+      "address": "/?screen=catalogue;route=components/data-grid",
+      "screen": "catalogue",
+      "route": "/components/data-grid",
+      "title": "Data Grid",
+      "documentTitle": "Data Grid · FrontX",
+      "description": "Data Grid examples: a table of records with search, sorting and pagination, a custom empty state, a sticky header and a pinned column.",
+      "indexable": false,
+      "og": {
+        "title": "Data Grid · FrontX",
+        "description": "Data Grid examples: a table of records with search, sorting and pagination, a custom empty state, a sticky header and a pinned column.",
+        "url": "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/data-grid",
+        "type": "website",
+        "siteName": "FrontX · Constructor Fabric",
+        "locale": "en",
+        "image": "https://cfabric.github.io/frontx-showcase-previews/pr-18/og-image.png"
+      }
+    },
+    "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/data-table": {
+      "address": "/?screen=catalogue;route=components/data-table",
+      "screen": "catalogue",
+      "route": "/components/data-table",
+      "title": "Data Table",
+      "documentTitle": "Data Table · FrontX",
+      "description": "Data Table examples: tabular data with sorting, optional row selection and pagination, built from one columns and data pair.",
+      "indexable": false,
+      "og": {
+        "title": "Data Table · FrontX",
+        "description": "Data Table examples: tabular data with sorting, optional row selection and pagination, built from one columns and data pair.",
+        "url": "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/data-table",
+        "type": "website",
+        "siteName": "FrontX · Constructor Fabric",
+        "locale": "en",
+        "image": "https://cfabric.github.io/frontx-showcase-previews/pr-18/og-image.png"
+      }
+    },
+    "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/date-picker": {
+      "address": "/?screen=catalogue;route=components/date-picker",
+      "screen": "catalogue",
+      "route": "/components/date-picker",
+      "title": "Date Picker",
+      "documentTitle": "Date Picker · FrontX",
+      "description": "Date Picker examples: picking one day or a date range from a calendar that opens in a popover from a button or a typed field.",
+      "indexable": false,
+      "og": {
+        "title": "Date Picker · FrontX",
+        "description": "Date Picker examples: picking one day or a date range from a calendar that opens in a popover from a button or a typed field.",
+        "url": "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/date-picker",
+        "type": "website",
+        "siteName": "FrontX · Constructor Fabric",
+        "locale": "en",
+        "image": "https://cfabric.github.io/frontx-showcase-previews/pr-18/og-image.png"
+      }
+    },
+    "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/description-list": {
+      "address": "/?screen=catalogue;route=components/description-list",
+      "screen": "catalogue",
+      "route": "/components/description-list",
+      "title": "Description List",
+      "documentTitle": "Description List · FrontX",
+      "description": "Description List examples: term and value pairs, stacked or side by side, in the default and the small size.",
+      "indexable": false,
+      "og": {
+        "title": "Description List · FrontX",
+        "description": "Description List examples: term and value pairs, stacked or side by side, in the default and the small size.",
+        "url": "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/description-list",
+        "type": "website",
+        "siteName": "FrontX · Constructor Fabric",
+        "locale": "en",
+        "image": "https://cfabric.github.io/frontx-showcase-previews/pr-18/og-image.png"
+      }
+    },
+    "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/dialog": {
+      "address": "/?screen=catalogue;route=components/dialog",
+      "screen": "catalogue",
+      "route": "/components/dialog",
+      "title": "Dialog",
+      "documentTitle": "Dialog · FrontX",
+      "description": "Dialog examples: a centered modal popup opened from a trigger that blocks the rest of the page while it is open.",
+      "indexable": false,
+      "og": {
+        "title": "Dialog · FrontX",
+        "description": "Dialog examples: a centered modal popup opened from a trigger that blocks the rest of the page while it is open.",
+        "url": "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/dialog",
+        "type": "website",
+        "siteName": "FrontX · Constructor Fabric",
+        "locale": "en",
+        "image": "https://cfabric.github.io/frontx-showcase-previews/pr-18/og-image.png"
+      }
+    },
+    "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/direction": {
+      "address": "/?screen=catalogue;route=components/direction",
+      "screen": "catalogue",
+      "route": "/components/direction",
+      "title": "Direction",
+      "documentTitle": "Direction · FrontX",
+      "description": "Direction examples: a provider that shares a left-to-right or right-to-left reading direction with the components below it.",
+      "indexable": false,
+      "og": {
+        "title": "Direction · FrontX",
+        "description": "Direction examples: a provider that shares a left-to-right or right-to-left reading direction with the components below it.",
+        "url": "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/direction",
+        "type": "website",
+        "siteName": "FrontX · Constructor Fabric",
+        "locale": "en",
+        "image": "https://cfabric.github.io/frontx-showcase-previews/pr-18/og-image.png"
+      }
+    },
+    "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/drawer": {
+      "address": "/?screen=catalogue;route=components/drawer",
+      "screen": "catalogue",
+      "route": "/components/drawer",
+      "title": "Drawer",
+      "documentTitle": "Drawer · FrontX",
+      "description": "Drawer examples: an edge-anchored panel opened from a trigger that the user can dismiss with a swipe gesture.",
+      "indexable": false,
+      "og": {
+        "title": "Drawer · FrontX",
+        "description": "Drawer examples: an edge-anchored panel opened from a trigger that the user can dismiss with a swipe gesture.",
+        "url": "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/drawer",
+        "type": "website",
+        "siteName": "FrontX · Constructor Fabric",
+        "locale": "en",
+        "image": "https://cfabric.github.io/frontx-showcase-previews/pr-18/og-image.png"
+      }
+    },
+    "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/dropdown-menu": {
+      "address": "/?screen=catalogue;route=components/dropdown-menu",
+      "screen": "catalogue",
+      "route": "/components/dropdown-menu",
+      "title": "Dropdown Menu",
+      "documentTitle": "Dropdown Menu · FrontX",
+      "description": "Dropdown Menu examples: a menu of actions opened from a trigger, with groups, separators, checkbox and radio items, and submenus.",
+      "indexable": false,
+      "og": {
+        "title": "Dropdown Menu · FrontX",
+        "description": "Dropdown Menu examples: a menu of actions opened from a trigger, with groups, separators, checkbox and radio items, and submenus.",
+        "url": "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/dropdown-menu",
+        "type": "website",
+        "siteName": "FrontX · Constructor Fabric",
+        "locale": "en",
+        "image": "https://cfabric.github.io/frontx-showcase-previews/pr-18/og-image.png"
+      }
+    },
+    "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/empty": {
+      "address": "/?screen=catalogue;route=components/empty",
+      "screen": "catalogue",
+      "route": "/components/empty",
+      "title": "Empty",
+      "documentTitle": "Empty · FrontX",
+      "description": "Empty examples: a placeholder for a list, table or panel with nothing to show, explaining why and offering a way forward.",
+      "indexable": false,
+      "og": {
+        "title": "Empty · FrontX",
+        "description": "Empty examples: a placeholder for a list, table or panel with nothing to show, explaining why and offering a way forward.",
+        "url": "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/empty",
+        "type": "website",
+        "siteName": "FrontX · Constructor Fabric",
+        "locale": "en",
+        "image": "https://cfabric.github.io/frontx-showcase-previews/pr-18/og-image.png"
+      }
+    },
+    "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/field": {
+      "address": "/?screen=catalogue;route=components/field",
+      "screen": "catalogue",
+      "route": "/components/field",
+      "title": "Field",
+      "documentTitle": "Field · FrontX",
+      "description": "Field examples: one form control laid out with its label, its description and its validation message.",
+      "indexable": false,
+      "og": {
+        "title": "Field · FrontX",
+        "description": "Field examples: one form control laid out with its label, its description and its validation message.",
+        "url": "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/field",
+        "type": "website",
+        "siteName": "FrontX · Constructor Fabric",
+        "locale": "en",
+        "image": "https://cfabric.github.io/frontx-showcase-previews/pr-18/og-image.png"
+      }
+    },
+    "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/heading": {
+      "address": "/?screen=catalogue;route=components/heading",
+      "screen": "catalogue",
+      "route": "/components/heading",
+      "title": "Heading",
+      "documentTitle": "Heading · FrontX",
+      "description": "Heading examples: the display and heading roles of the type ramp, with the heading level chosen apart from the look.",
+      "indexable": false,
+      "og": {
+        "title": "Heading · FrontX",
+        "description": "Heading examples: the display and heading roles of the type ramp, with the heading level chosen apart from the look.",
+        "url": "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/heading",
+        "type": "website",
+        "siteName": "FrontX · Constructor Fabric",
+        "locale": "en",
+        "image": "https://cfabric.github.io/frontx-showcase-previews/pr-18/og-image.png"
+      }
+    },
+    "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/hover-card": {
+      "address": "/?screen=catalogue;route=components/hover-card",
+      "screen": "catalogue",
+      "route": "/components/hover-card",
+      "title": "Hover Card",
+      "documentTitle": "Hover Card · FrontX",
+      "description": "Hover Card examples: a preview card that a link shows on hover or keyboard focus.",
+      "indexable": false,
+      "og": {
+        "title": "Hover Card · FrontX",
+        "description": "Hover Card examples: a preview card that a link shows on hover or keyboard focus.",
+        "url": "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/hover-card",
+        "type": "website",
+        "siteName": "FrontX · Constructor Fabric",
+        "locale": "en",
+        "image": "https://cfabric.github.io/frontx-showcase-previews/pr-18/og-image.png"
+      }
+    },
+    "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/input": {
+      "address": "/?screen=catalogue;route=components/input",
+      "screen": "catalogue",
+      "route": "/components/input",
+      "title": "Input",
+      "documentTitle": "Input · FrontX",
+      "description": "Input examples: basic, in a field, disabled, invalid, file, inline and grid layouts, required, with a badge, in an input or button group, and in a form.",
+      "indexable": false,
+      "og": {
+        "title": "Input · FrontX",
+        "description": "Input examples: basic, in a field, disabled, invalid, file, inline and grid layouts, required, with a badge, in an input or button group, and in a form.",
+        "url": "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/input",
+        "type": "website",
+        "siteName": "FrontX · Constructor Fabric",
+        "locale": "en",
+        "image": "https://cfabric.github.io/frontx-showcase-previews/pr-18/og-image.png"
+      }
+    },
+    "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/input-group": {
+      "address": "/?screen=catalogue;route=components/input-group",
+      "screen": "catalogue",
+      "route": "/components/input-group",
+      "title": "Input Group",
+      "documentTitle": "Input Group · FrontX",
+      "description": "Input Group examples: one text field and its addons, such as icons, text and compact actions, framed as a single field.",
+      "indexable": false,
+      "og": {
+        "title": "Input Group · FrontX",
+        "description": "Input Group examples: one text field and its addons, such as icons, text and compact actions, framed as a single field.",
+        "url": "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/input-group",
+        "type": "website",
+        "siteName": "FrontX · Constructor Fabric",
+        "locale": "en",
+        "image": "https://cfabric.github.io/frontx-showcase-previews/pr-18/og-image.png"
+      }
+    },
+    "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/input-otp": {
+      "address": "/?screen=catalogue;route=components/input-otp",
+      "screen": "catalogue",
+      "route": "/components/input-otp",
+      "title": "Input OTP",
+      "documentTitle": "Input OTP · FrontX",
+      "description": "Input OTP examples: a fixed-length one-time code entered one character per slot and collected as one string value.",
+      "indexable": false,
+      "og": {
+        "title": "Input OTP · FrontX",
+        "description": "Input OTP examples: a fixed-length one-time code entered one character per slot and collected as one string value.",
+        "url": "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/input-otp",
+        "type": "website",
+        "siteName": "FrontX · Constructor Fabric",
+        "locale": "en",
+        "image": "https://cfabric.github.io/frontx-showcase-previews/pr-18/og-image.png"
+      }
+    },
+    "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/item": {
+      "address": "/?screen=catalogue;route=components/item",
+      "screen": "catalogue",
+      "route": "/components/item",
+      "title": "Item",
+      "documentTitle": "Item · FrontX",
+      "description": "Item examples: list rows that share one shape, with media, a title, a description and trailing actions, in outline and muted variants.",
+      "indexable": false,
+      "og": {
+        "title": "Item · FrontX",
+        "description": "Item examples: list rows that share one shape, with media, a title, a description and trailing actions, in outline and muted variants.",
+        "url": "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/item",
+        "type": "website",
+        "siteName": "FrontX · Constructor Fabric",
+        "locale": "en",
+        "image": "https://cfabric.github.io/frontx-showcase-previews/pr-18/og-image.png"
+      }
+    },
+    "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/kbd": {
+      "address": "/?screen=catalogue;route=components/kbd",
+      "screen": "catalogue",
+      "route": "/components/kbd",
+      "title": "Kbd",
+      "documentTitle": "Kbd · FrontX",
+      "description": "Kbd examples: key caps and keyboard shortcuts marked up so they read as keys on screen, alone or grouped.",
+      "indexable": false,
+      "og": {
+        "title": "Kbd · FrontX",
+        "description": "Kbd examples: key caps and keyboard shortcuts marked up so they read as keys on screen, alone or grouped.",
+        "url": "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/kbd",
+        "type": "website",
+        "siteName": "FrontX · Constructor Fabric",
+        "locale": "en",
+        "image": "https://cfabric.github.io/frontx-showcase-previews/pr-18/og-image.png"
+      }
+    },
+    "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/label": {
+      "address": "/?screen=catalogue;route=components/label",
+      "screen": "catalogue",
+      "route": "/components/label",
+      "title": "Label",
+      "documentTitle": "Label · FrontX",
+      "description": "Label examples: a caption that names a form control for assistive technology and drives the control when clicked.",
+      "indexable": false,
+      "og": {
+        "title": "Label · FrontX",
+        "description": "Label examples: a caption that names a form control for assistive technology and drives the control when clicked.",
+        "url": "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/label",
+        "type": "website",
+        "siteName": "FrontX · Constructor Fabric",
+        "locale": "en",
+        "image": "https://cfabric.github.io/frontx-showcase-previews/pr-18/og-image.png"
+      }
+    },
+    "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/link": {
+      "address": "/?screen=catalogue;route=components/link",
+      "screen": "catalogue",
+      "route": "/components/link",
+      "title": "Link",
+      "documentTitle": "Link · FrontX",
+      "description": "Link examples: links inside text in the default, muted and inherited colours, an external link that opens a new tab, and an icon that follows the text.",
+      "indexable": false,
+      "og": {
+        "title": "Link · FrontX",
+        "description": "Link examples: links inside text in the default, muted and inherited colours, an external link that opens a new tab, and an icon that follows the text.",
+        "url": "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/link",
+        "type": "website",
+        "siteName": "FrontX · Constructor Fabric",
+        "locale": "en",
+        "image": "https://cfabric.github.io/frontx-showcase-previews/pr-18/og-image.png"
+      }
+    },
+    "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/marker": {
+      "address": "/?screen=catalogue;route=components/marker",
+      "screen": "catalogue",
+      "route": "/components/marker",
+      "title": "Marker",
+      "documentTitle": "Marker · FrontX",
+      "description": "Marker examples: status updates, system notes and labelled breaks inside a conversation thread, each as one muted full-width row.",
+      "indexable": false,
+      "og": {
+        "title": "Marker · FrontX",
+        "description": "Marker examples: status updates, system notes and labelled breaks inside a conversation thread, each as one muted full-width row.",
+        "url": "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/marker",
+        "type": "website",
+        "siteName": "FrontX · Constructor Fabric",
+        "locale": "en",
+        "image": "https://cfabric.github.io/frontx-showcase-previews/pr-18/og-image.png"
+      }
+    },
+    "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/menubar": {
+      "address": "/?screen=catalogue;route=components/menubar",
+      "screen": "catalogue",
+      "route": "/components/menubar",
+      "title": "Menubar",
+      "documentTitle": "Menubar · FrontX",
+      "description": "Menubar examples: a persistent row of application menus such as File, Edit and View, navigated with the arrow keys.",
+      "indexable": false,
+      "og": {
+        "title": "Menubar · FrontX",
+        "description": "Menubar examples: a persistent row of application menus such as File, Edit and View, navigated with the arrow keys.",
+        "url": "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/menubar",
+        "type": "website",
+        "siteName": "FrontX · Constructor Fabric",
+        "locale": "en",
+        "image": "https://cfabric.github.io/frontx-showcase-previews/pr-18/og-image.png"
+      }
+    },
+    "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/message": {
+      "address": "/?screen=catalogue;route=components/message",
+      "screen": "catalogue",
+      "route": "/components/message",
+      "title": "Message",
+      "documentTitle": "Message · FrontX",
+      "description": "Message examples: one conversation message laid out as a row, with an avatar beside its header, content surface and footer.",
+      "indexable": false,
+      "og": {
+        "title": "Message · FrontX",
+        "description": "Message examples: one conversation message laid out as a row, with an avatar beside its header, content surface and footer.",
+        "url": "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/message",
+        "type": "website",
+        "siteName": "FrontX · Constructor Fabric",
+        "locale": "en",
+        "image": "https://cfabric.github.io/frontx-showcase-previews/pr-18/og-image.png"
+      }
+    },
+    "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/message-scroller": {
+      "address": "/?screen=catalogue;route=components/message-scroller",
+      "screen": "catalogue",
+      "route": "/components/message-scroller",
+      "title": "Message Scroller",
+      "documentTitle": "Message Scroller · FrontX",
+      "description": "Message Scroller examples: a scrolling message transcript that follows new content and floats a jump-to-latest button over its edge.",
+      "indexable": false,
+      "og": {
+        "title": "Message Scroller · FrontX",
+        "description": "Message Scroller examples: a scrolling message transcript that follows new content and floats a jump-to-latest button over its edge.",
+        "url": "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/message-scroller",
+        "type": "website",
+        "siteName": "FrontX · Constructor Fabric",
+        "locale": "en",
+        "image": "https://cfabric.github.io/frontx-showcase-previews/pr-18/og-image.png"
+      }
+    },
+    "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/native-select": {
+      "address": "/?screen=catalogue;route=components/native-select",
+      "screen": "catalogue",
+      "route": "/components/native-select",
+      "title": "Native Select",
+      "documentTitle": "Native Select · FrontX",
+      "description": "Native Select examples: the browser's own select control in the kit's field styling, with the platform handling the popup.",
+      "indexable": false,
+      "og": {
+        "title": "Native Select · FrontX",
+        "description": "Native Select examples: the browser's own select control in the kit's field styling, with the platform handling the popup.",
+        "url": "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/native-select",
+        "type": "website",
+        "siteName": "FrontX · Constructor Fabric",
+        "locale": "en",
+        "image": "https://cfabric.github.io/frontx-showcase-previews/pr-18/og-image.png"
+      }
+    },
+    "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/navigation-menu": {
+      "address": "/?screen=catalogue;route=components/navigation-menu",
+      "screen": "catalogue",
+      "route": "/components/navigation-menu",
+      "title": "Navigation Menu",
+      "documentTitle": "Navigation Menu · FrontX",
+      "description": "Navigation Menu examples: a site navigation bar whose entries are plain links or triggers that expand into a shared panel of links.",
+      "indexable": false,
+      "og": {
+        "title": "Navigation Menu · FrontX",
+        "description": "Navigation Menu examples: a site navigation bar whose entries are plain links or triggers that expand into a shared panel of links.",
+        "url": "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/navigation-menu",
+        "type": "website",
+        "siteName": "FrontX · Constructor Fabric",
+        "locale": "en",
+        "image": "https://cfabric.github.io/frontx-showcase-previews/pr-18/og-image.png"
+      }
+    },
+    "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/page-header": {
+      "address": "/?screen=catalogue;route=components/page-header",
+      "screen": "catalogue",
+      "route": "/components/page-header",
+      "title": "Page Header",
+      "documentTitle": "Page Header · FrontX",
+      "description": "Page Header examples: the title row of a page with an eyebrow or back link, a badge or status, a description, section tabs and actions.",
+      "indexable": false,
+      "og": {
+        "title": "Page Header · FrontX",
+        "description": "Page Header examples: the title row of a page with an eyebrow or back link, a badge or status, a description, section tabs and actions.",
+        "url": "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/page-header",
+        "type": "website",
+        "siteName": "FrontX · Constructor Fabric",
+        "locale": "en",
+        "image": "https://cfabric.github.io/frontx-showcase-previews/pr-18/og-image.png"
+      }
+    },
+    "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/pagination": {
+      "address": "/?screen=catalogue;route=components/pagination",
+      "screen": "catalogue",
+      "route": "/components/pagination",
+      "title": "Pagination",
+      "documentTitle": "Pagination · FrontX",
+      "description": "Pagination examples: links to each page of one paged result set, with previous and next controls and an ellipsis for skipped pages.",
+      "indexable": false,
+      "og": {
+        "title": "Pagination · FrontX",
+        "description": "Pagination examples: links to each page of one paged result set, with previous and next controls and an ellipsis for skipped pages.",
+        "url": "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/pagination",
+        "type": "website",
+        "siteName": "FrontX · Constructor Fabric",
+        "locale": "en",
+        "image": "https://cfabric.github.io/frontx-showcase-previews/pr-18/og-image.png"
+      }
+    },
+    "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/popover": {
+      "address": "/?screen=catalogue;route=components/popover",
+      "screen": "catalogue",
+      "route": "/components/popover",
+      "title": "Popover",
+      "documentTitle": "Popover · FrontX",
+      "description": "Popover examples: a floating panel that a trigger opens beside itself, for content and controls that do not need a modal.",
+      "indexable": false,
+      "og": {
+        "title": "Popover · FrontX",
+        "description": "Popover examples: a floating panel that a trigger opens beside itself, for content and controls that do not need a modal.",
+        "url": "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/popover",
+        "type": "website",
+        "siteName": "FrontX · Constructor Fabric",
+        "locale": "en",
+        "image": "https://cfabric.github.io/frontx-showcase-previews/pr-18/og-image.png"
+      }
+    },
+    "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/portal-container": {
+      "address": "/?screen=catalogue;route=components/portal-container",
+      "screen": "catalogue",
+      "route": "/components/portal-container",
+      "title": "Portal Container",
+      "documentTitle": "Portal Container · FrontX",
+      "description": "Portal Container examples: a provider that names the node every kit popup below it portals into, read back with its hook.",
+      "indexable": false,
+      "og": {
+        "title": "Portal Container · FrontX",
+        "description": "Portal Container examples: a provider that names the node every kit popup below it portals into, read back with its hook.",
+        "url": "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/portal-container",
+        "type": "website",
+        "siteName": "FrontX · Constructor Fabric",
+        "locale": "en",
+        "image": "https://cfabric.github.io/frontx-showcase-previews/pr-18/og-image.png"
+      }
+    },
+    "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/progress": {
+      "address": "/?screen=catalogue;route=components/progress",
+      "screen": "catalogue",
+      "route": "/components/progress",
+      "title": "Progress",
+      "documentTitle": "Progress · FrontX",
+      "description": "Progress examples: a bar that shows how far a task has progressed, or that work is still running when progress cannot be measured.",
+      "indexable": false,
+      "og": {
+        "title": "Progress · FrontX",
+        "description": "Progress examples: a bar that shows how far a task has progressed, or that work is still running when progress cannot be measured.",
+        "url": "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/progress",
+        "type": "website",
+        "siteName": "FrontX · Constructor Fabric",
+        "locale": "en",
+        "image": "https://cfabric.github.io/frontx-showcase-previews/pr-18/og-image.png"
+      }
+    },
+    "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/questionnaire": {
+      "address": "/?screen=catalogue;route=components/questionnaire",
+      "screen": "catalogue",
+      "route": "/components/questionnaire",
+      "title": "Questionnaire",
+      "documentTitle": "Questionnaire · FrontX",
+      "description": "Questionnaire examples: a form that asks one question at a time, tracks answered and skipped items and validates each before moving on.",
+      "indexable": false,
+      "og": {
+        "title": "Questionnaire · FrontX",
+        "description": "Questionnaire examples: a form that asks one question at a time, tracks answered and skipped items and validates each before moving on.",
+        "url": "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/questionnaire",
+        "type": "website",
+        "siteName": "FrontX · Constructor Fabric",
+        "locale": "en",
+        "image": "https://cfabric.github.io/frontx-showcase-previews/pr-18/og-image.png"
+      }
+    },
+    "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/radio-group": {
+      "address": "/?screen=catalogue;route=components/radio-group",
+      "screen": "catalogue",
+      "route": "/components/radio-group",
+      "title": "Radio Group",
+      "documentTitle": "Radio Group · FrontX",
+      "description": "Radio Group examples: picking exactly one option from a small visible set, tracked as one shared value.",
+      "indexable": false,
+      "og": {
+        "title": "Radio Group · FrontX",
+        "description": "Radio Group examples: picking exactly one option from a small visible set, tracked as one shared value.",
+        "url": "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/radio-group",
+        "type": "website",
+        "siteName": "FrontX · Constructor Fabric",
+        "locale": "en",
+        "image": "https://cfabric.github.io/frontx-showcase-previews/pr-18/og-image.png"
+      }
+    },
+    "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/resizable": {
+      "address": "/?screen=catalogue;route=components/resizable",
+      "screen": "catalogue",
+      "route": "/components/resizable",
+      "title": "Resizable",
+      "documentTitle": "Resizable · FrontX",
+      "description": "Resizable examples: split panes the user resizes by dragging a handle, nested for multi-pane layouts.",
+      "indexable": false,
+      "og": {
+        "title": "Resizable · FrontX",
+        "description": "Resizable examples: split panes the user resizes by dragging a handle, nested for multi-pane layouts.",
+        "url": "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/resizable",
+        "type": "website",
+        "siteName": "FrontX · Constructor Fabric",
+        "locale": "en",
+        "image": "https://cfabric.github.io/frontx-showcase-previews/pr-18/og-image.png"
+      }
+    },
+    "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/scroll-area": {
+      "address": "/?screen=catalogue;route=components/scroll-area",
+      "screen": "catalogue",
+      "route": "/components/scroll-area",
+      "title": "Scroll Area",
+      "documentTitle": "Scroll Area · FrontX",
+      "description": "Scroll Area examples: a bounded region that scrolls with the kit's own scrollbar in place of the platform's native one.",
+      "indexable": false,
+      "og": {
+        "title": "Scroll Area · FrontX",
+        "description": "Scroll Area examples: a bounded region that scrolls with the kit's own scrollbar in place of the platform's native one.",
+        "url": "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/scroll-area",
+        "type": "website",
+        "siteName": "FrontX · Constructor Fabric",
+        "locale": "en",
+        "image": "https://cfabric.github.io/frontx-showcase-previews/pr-18/og-image.png"
+      }
+    },
+    "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/select": {
+      "address": "/?screen=catalogue;route=components/select",
+      "screen": "catalogue",
+      "route": "/components/select",
+      "title": "Select",
+      "documentTitle": "Select · FrontX",
+      "description": "Select examples: a pick-one field whose trigger opens a popup list of options, with groups, labels and disabled items.",
+      "indexable": false,
+      "og": {
+        "title": "Select · FrontX",
+        "description": "Select examples: a pick-one field whose trigger opens a popup list of options, with groups, labels and disabled items.",
+        "url": "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/select",
+        "type": "website",
+        "siteName": "FrontX · Constructor Fabric",
+        "locale": "en",
+        "image": "https://cfabric.github.io/frontx-showcase-previews/pr-18/og-image.png"
+      }
+    },
+    "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/separator": {
+      "address": "/?screen=catalogue;route=components/separator",
+      "screen": "catalogue",
+      "route": "/components/separator",
+      "title": "Separator",
+      "documentTitle": "Separator · FrontX",
+      "description": "Separator examples: a thin horizontal or vertical line between two sections or items of content.",
+      "indexable": false,
+      "og": {
+        "title": "Separator · FrontX",
+        "description": "Separator examples: a thin horizontal or vertical line between two sections or items of content.",
+        "url": "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/separator",
+        "type": "website",
+        "siteName": "FrontX · Constructor Fabric",
+        "locale": "en",
+        "image": "https://cfabric.github.io/frontx-showcase-previews/pr-18/og-image.png"
+      }
+    },
+    "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/sheet": {
+      "address": "/?screen=catalogue;route=components/sheet",
+      "screen": "catalogue",
+      "route": "/components/sheet",
+      "title": "Sheet",
+      "documentTitle": "Sheet · FrontX",
+      "description": "Sheet examples: a panel anchored to one edge of the screen and opened from a trigger, on any of the four sides.",
+      "indexable": false,
+      "og": {
+        "title": "Sheet · FrontX",
+        "description": "Sheet examples: a panel anchored to one edge of the screen and opened from a trigger, on any of the four sides.",
+        "url": "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/sheet",
+        "type": "website",
+        "siteName": "FrontX · Constructor Fabric",
+        "locale": "en",
+        "image": "https://cfabric.github.io/frontx-showcase-previews/pr-18/og-image.png"
+      }
+    },
+    "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/sidebar": {
+      "address": "/?screen=catalogue;route=components/sidebar",
+      "screen": "catalogue",
+      "route": "/components/sidebar",
+      "title": "Sidebar",
+      "documentTitle": "Sidebar · FrontX",
+      "description": "Sidebar examples: an application side panel that collapses off-canvas or to an icon rail and becomes a slide-in sheet on narrow screens.",
+      "indexable": false,
+      "og": {
+        "title": "Sidebar · FrontX",
+        "description": "Sidebar examples: an application side panel that collapses off-canvas or to an icon rail and becomes a slide-in sheet on narrow screens.",
+        "url": "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/sidebar",
+        "type": "website",
+        "siteName": "FrontX · Constructor Fabric",
+        "locale": "en",
+        "image": "https://cfabric.github.io/frontx-showcase-previews/pr-18/og-image.png"
+      }
+    },
+    "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/skeleton": {
+      "address": "/?screen=catalogue;route=components/skeleton",
+      "screen": "catalogue",
+      "route": "/components/skeleton",
+      "title": "Skeleton",
+      "documentTitle": "Skeleton · FrontX",
+      "description": "Skeleton examples: pulsing placeholder shapes that stand in for content while it is still loading.",
+      "indexable": false,
+      "og": {
+        "title": "Skeleton · FrontX",
+        "description": "Skeleton examples: pulsing placeholder shapes that stand in for content while it is still loading.",
+        "url": "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/skeleton",
+        "type": "website",
+        "siteName": "FrontX · Constructor Fabric",
+        "locale": "en",
+        "image": "https://cfabric.github.io/frontx-showcase-previews/pr-18/og-image.png"
+      }
+    },
+    "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/slider": {
+      "address": "/?screen=catalogue;route=components/slider",
+      "screen": "catalogue",
+      "route": "/components/slider",
+      "title": "Slider",
+      "documentTitle": "Slider · FrontX",
+      "description": "Slider examples: picking a number or a range of two numbers from a bounded scale by dragging, clicking the track or pressing arrow keys.",
+      "indexable": false,
+      "og": {
+        "title": "Slider · FrontX",
+        "description": "Slider examples: picking a number or a range of two numbers from a bounded scale by dragging, clicking the track or pressing arrow keys.",
+        "url": "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/slider",
+        "type": "website",
+        "siteName": "FrontX · Constructor Fabric",
+        "locale": "en",
+        "image": "https://cfabric.github.io/frontx-showcase-previews/pr-18/og-image.png"
+      }
+    },
+    "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/spinner": {
+      "address": "/?screen=catalogue;route=components/spinner",
+      "screen": "catalogue",
+      "route": "/components/spinner",
+      "title": "Spinner",
+      "documentTitle": "Spinner · FrontX",
+      "description": "Spinner examples: a small spinning glyph that shows something is loading, or a loading block with a label and a description.",
+      "indexable": false,
+      "og": {
+        "title": "Spinner · FrontX",
+        "description": "Spinner examples: a small spinning glyph that shows something is loading, or a loading block with a label and a description.",
+        "url": "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/spinner",
+        "type": "website",
+        "siteName": "FrontX · Constructor Fabric",
+        "locale": "en",
+        "image": "https://cfabric.github.io/frontx-showcase-previews/pr-18/og-image.png"
+      }
+    },
+    "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/status-dot": {
+      "address": "/?screen=catalogue;route=components/status-dot",
+      "screen": "catalogue",
+      "route": "/components/status-dot",
+      "title": "Status Dot",
+      "documentTitle": "Status Dot · FrontX",
+      "description": "Status Dot examples: a small round dot with an optional label in the same tone that reports the state of something.",
+      "indexable": false,
+      "og": {
+        "title": "Status Dot · FrontX",
+        "description": "Status Dot examples: a small round dot with an optional label in the same tone that reports the state of something.",
+        "url": "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/status-dot",
+        "type": "website",
+        "siteName": "FrontX · Constructor Fabric",
+        "locale": "en",
+        "image": "https://cfabric.github.io/frontx-showcase-previews/pr-18/og-image.png"
+      }
+    },
+    "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/switch": {
+      "address": "/?screen=catalogue;route=components/switch",
+      "screen": "catalogue",
+      "route": "/components/switch",
+      "title": "Switch",
+      "documentTitle": "Switch · FrontX",
+      "description": "Switch examples: a control that turns one independent setting on or off, with the change taking effect immediately.",
+      "indexable": false,
+      "og": {
+        "title": "Switch · FrontX",
+        "description": "Switch examples: a control that turns one independent setting on or off, with the change taking effect immediately.",
+        "url": "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/switch",
+        "type": "website",
+        "siteName": "FrontX · Constructor Fabric",
+        "locale": "en",
+        "image": "https://cfabric.github.io/frontx-showcase-previews/pr-18/og-image.png"
+      }
+    },
+    "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/table": {
+      "address": "/?screen=catalogue;route=components/table",
+      "screen": "catalogue",
+      "route": "/components/table",
+      "title": "Table",
+      "documentTitle": "Table · FrontX",
+      "description": "Table examples: tabular data as a styled native HTML table with a header, body, footer and caption, in density variants.",
+      "indexable": false,
+      "og": {
+        "title": "Table · FrontX",
+        "description": "Table examples: tabular data as a styled native HTML table with a header, body, footer and caption, in density variants.",
+        "url": "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/table",
+        "type": "website",
+        "siteName": "FrontX · Constructor Fabric",
+        "locale": "en",
+        "image": "https://cfabric.github.io/frontx-showcase-previews/pr-18/og-image.png"
+      }
+    },
+    "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/tabs": {
+      "address": "/?screen=catalogue;route=components/tabs",
+      "screen": "catalogue",
+      "route": "/components/tabs",
+      "title": "Tabs",
+      "documentTitle": "Tabs · FrontX",
+      "description": "Tabs examples: panels that share the same screen space, switched from a list of tabs with exactly one panel shown at a time.",
+      "indexable": false,
+      "og": {
+        "title": "Tabs · FrontX",
+        "description": "Tabs examples: panels that share the same screen space, switched from a list of tabs with exactly one panel shown at a time.",
+        "url": "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/tabs",
+        "type": "website",
+        "siteName": "FrontX · Constructor Fabric",
+        "locale": "en",
+        "image": "https://cfabric.github.io/frontx-showcase-previews/pr-18/og-image.png"
+      }
+    },
+    "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/text": {
+      "address": "/?screen=catalogue;route=components/text",
+      "screen": "catalogue",
+      "route": "/components/text",
+      "title": "Text",
+      "documentTitle": "Text · FrontX",
+      "description": "Text examples: the body, label, meta, mono, micro and key-figure roles of the type ramp, in the default and the muted tone.",
+      "indexable": false,
+      "og": {
+        "title": "Text · FrontX",
+        "description": "Text examples: the body, label, meta, mono, micro and key-figure roles of the type ramp, in the default and the muted tone.",
+        "url": "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/text",
+        "type": "website",
+        "siteName": "FrontX · Constructor Fabric",
+        "locale": "en",
+        "image": "https://cfabric.github.io/frontx-showcase-previews/pr-18/og-image.png"
+      }
+    },
+    "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/textarea": {
+      "address": "/?screen=catalogue;route=components/textarea",
+      "screen": "catalogue",
+      "route": "/components/textarea",
+      "title": "Textarea",
+      "documentTitle": "Textarea · FrontX",
+      "description": "Textarea examples: a styled native multi-line text field that grows with its content.",
+      "indexable": false,
+      "og": {
+        "title": "Textarea · FrontX",
+        "description": "Textarea examples: a styled native multi-line text field that grows with its content.",
+        "url": "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/textarea",
+        "type": "website",
+        "siteName": "FrontX · Constructor Fabric",
+        "locale": "en",
+        "image": "https://cfabric.github.io/frontx-showcase-previews/pr-18/og-image.png"
+      }
+    },
+    "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/toast": {
+      "address": "/?screen=catalogue;route=components/toast",
+      "screen": "catalogue",
+      "route": "/components/toast",
+      "title": "Toast",
+      "documentTitle": "Toast · FrontX",
+      "description": "Toast examples: brief transient notifications fired from code and stacked in a corner, with type icons and an optional action button.",
+      "indexable": false,
+      "og": {
+        "title": "Toast · FrontX",
+        "description": "Toast examples: brief transient notifications fired from code and stacked in a corner, with type icons and an optional action button.",
+        "url": "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/toast",
+        "type": "website",
+        "siteName": "FrontX · Constructor Fabric",
+        "locale": "en",
+        "image": "https://cfabric.github.io/frontx-showcase-previews/pr-18/og-image.png"
+      }
+    },
+    "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/toggle": {
+      "address": "/?screen=catalogue;route=components/toggle",
+      "screen": "catalogue",
+      "route": "/components/toggle",
+      "title": "Toggle",
+      "documentTitle": "Toggle · FrontX",
+      "description": "Toggle examples: a button that flips one independent on or off state, in default and outline variants and several sizes.",
+      "indexable": false,
+      "og": {
+        "title": "Toggle · FrontX",
+        "description": "Toggle examples: a button that flips one independent on or off state, in default and outline variants and several sizes.",
+        "url": "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/toggle",
+        "type": "website",
+        "siteName": "FrontX · Constructor Fabric",
+        "locale": "en",
+        "image": "https://cfabric.github.io/frontx-showcase-previews/pr-18/og-image.png"
+      }
+    },
+    "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/toggle-group": {
+      "address": "/?screen=catalogue;route=components/toggle-group",
+      "screen": "catalogue",
+      "route": "/components/toggle-group",
+      "title": "Toggle Group",
+      "documentTitle": "Toggle Group · FrontX",
+      "description": "Toggle Group examples: a small set of related toggle buttons where the user presses one option or several.",
+      "indexable": false,
+      "og": {
+        "title": "Toggle Group · FrontX",
+        "description": "Toggle Group examples: a small set of related toggle buttons where the user presses one option or several.",
+        "url": "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/toggle-group",
+        "type": "website",
+        "siteName": "FrontX · Constructor Fabric",
+        "locale": "en",
+        "image": "https://cfabric.github.io/frontx-showcase-previews/pr-18/og-image.png"
+      }
+    },
+    "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/tooltip": {
+      "address": "/?screen=catalogue;route=components/tooltip",
+      "screen": "catalogue",
+      "route": "/components/tooltip",
+      "title": "Tooltip",
+      "documentTitle": "Tooltip · FrontX",
+      "description": "Tooltip examples: a short visual hint that a trigger shows on hover or keyboard focus.",
+      "indexable": false,
+      "og": {
+        "title": "Tooltip · FrontX",
+        "description": "Tooltip examples: a short visual hint that a trigger shows on hover or keyboard focus.",
+        "url": "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/tooltip",
+        "type": "website",
+        "siteName": "FrontX · Constructor Fabric",
+        "locale": "en",
+        "image": "https://cfabric.github.io/frontx-showcase-previews/pr-18/og-image.png"
+      }
+    },
+    "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/visually-hidden": {
+      "address": "/?screen=catalogue;route=components/visually-hidden",
+      "screen": "catalogue",
+      "route": "/components/visually-hidden",
+      "title": "Visually Hidden",
+      "documentTitle": "Visually Hidden · FrontX",
+      "description": "Visually Hidden examples: the name of an icon-only link and a table caption that a screen reader reads and the screen does not show.",
+      "indexable": false,
+      "og": {
+        "title": "Visually Hidden · FrontX",
+        "description": "Visually Hidden examples: the name of an icon-only link and a table caption that a screen reader reads and the screen does not show.",
+        "url": "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=components/visually-hidden",
+        "type": "website",
+        "siteName": "FrontX · Constructor Fabric",
+        "locale": "en",
+        "image": "https://cfabric.github.io/frontx-showcase-previews/pr-18/og-image.png"
+      }
+    },
+    "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=foundations/semantic-colors": {
+      "address": "/?screen=catalogue;route=foundations/semantic-colors",
+      "screen": "catalogue",
+      "route": "/foundations/semantic-colors",
+      "title": "Semantic Colors",
+      "documentTitle": "Semantic Colors · FrontX",
+      "description": "Semantic color tokens of @gears-frontx/ui-kit: every color role the theme defines, shown as swatches in the current light or dark theme.",
+      "indexable": false,
+      "og": {
+        "title": "Semantic Colors · FrontX",
+        "description": "Semantic color tokens of @gears-frontx/ui-kit: every color role the theme defines, shown as swatches in the current light or dark theme.",
+        "url": "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=foundations/semantic-colors",
+        "type": "website",
+        "siteName": "FrontX · Constructor Fabric",
+        "locale": "en",
+        "image": "https://cfabric.github.io/frontx-showcase-previews/pr-18/og-image.png"
+      }
+    },
+    "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=foundations/typography": {
+      "address": "/?screen=catalogue;route=foundations/typography",
+      "screen": "catalogue",
+      "route": "/foundations/typography",
+      "title": "Typography",
+      "documentTitle": "Typography · FrontX",
+      "description": "Type ramp tokens of @gears-frontx/ui-kit: each text role with its size, line height, weight and tracking, rendered as a specimen.",
+      "indexable": false,
+      "og": {
+        "title": "Typography · FrontX",
+        "description": "Type ramp tokens of @gears-frontx/ui-kit: each text role with its size, line height, weight and tracking, rendered as a specimen.",
+        "url": "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=foundations/typography",
+        "type": "website",
+        "siteName": "FrontX · Constructor Fabric",
+        "locale": "en",
+        "image": "https://cfabric.github.io/frontx-showcase-previews/pr-18/og-image.png"
+      }
+    },
+    "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=foundations/layout-elevation": {
+      "address": "/?screen=catalogue;route=foundations/layout-elevation",
+      "screen": "catalogue",
+      "route": "/foundations/layout-elevation",
+      "title": "Layout & Elevation",
+      "documentTitle": "Layout & Elevation · FrontX",
+      "description": "Layout and elevation tokens of @gears-frontx/ui-kit: the radius scale, the spacing steps and the shadow and scrim tokens.",
+      "indexable": false,
+      "og": {
+        "title": "Layout & Elevation · FrontX",
+        "description": "Layout and elevation tokens of @gears-frontx/ui-kit: the radius scale, the spacing steps and the shadow and scrim tokens.",
+        "url": "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=foundations/layout-elevation",
+        "type": "website",
+        "siteName": "FrontX · Constructor Fabric",
+        "locale": "en",
+        "image": "https://cfabric.github.io/frontx-showcase-previews/pr-18/og-image.png"
+      }
+    },
+    "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=examples/widgets": {
+      "address": "/?screen=catalogue;route=examples/widgets",
+      "screen": "catalogue",
+      "route": "/examples/widgets",
+      "title": "Widget examples",
+      "documentTitle": "Widget examples · FrontX",
+      "description": "Draft dashboard widgets built from @gears-frontx/ui-kit components, fed by mock product handlers.",
+      "indexable": false,
+      "og": {
+        "title": "Widget examples · FrontX",
+        "description": "Draft dashboard widgets built from @gears-frontx/ui-kit components, fed by mock product handlers.",
+        "url": "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=examples/widgets",
+        "type": "website",
+        "siteName": "FrontX · Constructor Fabric",
+        "locale": "en",
+        "image": "https://cfabric.github.io/frontx-showcase-previews/pr-18/og-image.png"
+      }
+    },
+    "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=examples/dashboard": {
+      "address": "/?screen=catalogue;route=examples/dashboard",
+      "screen": "catalogue",
+      "route": "/examples/dashboard",
+      "title": "Dashboard",
+      "documentTitle": "Dashboard · FrontX",
+      "description": "A draft dashboard of ui-kit widgets on the kit Grid, with mock product data handlers.",
+      "indexable": false,
+      "og": {
+        "title": "Dashboard · FrontX",
+        "description": "A draft dashboard of ui-kit widgets on the kit Grid, with mock product data handlers.",
+        "url": "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=examples/dashboard",
+        "type": "website",
+        "siteName": "FrontX · Constructor Fabric",
+        "locale": "en",
+        "image": "https://cfabric.github.io/frontx-showcase-previews/pr-18/og-image.png"
+      }
+    },
+    "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=foundations/widgets": {
+      "address": "/?screen=catalogue;route=foundations/widgets",
+      "screen": "catalogue",
+      "route": "/foundations/widgets",
+      "title": "Widgets",
+      "documentTitle": "Widgets · FrontX",
+      "description": "Every draft dashboard widget of @gears-frontx/ui-kit components on the kit Grid, with mock product handlers and a state switch.",
+      "indexable": false,
+      "og": {
+        "title": "Widgets · FrontX",
+        "description": "Every draft dashboard widget of @gears-frontx/ui-kit components on the kit Grid, with mock product handlers and a state switch.",
+        "url": "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=foundations/widgets",
+        "type": "website",
+        "siteName": "FrontX · Constructor Fabric",
+        "locale": "en",
+        "image": "https://cfabric.github.io/frontx-showcase-previews/pr-18/og-image.png"
+      }
+    },
+    "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=foundations/grid": {
+      "address": "/?screen=catalogue;route=foundations/grid",
+      "screen": "catalogue",
+      "route": "/foundations/grid",
+      "title": "Grid",
+      "documentTitle": "Grid · FrontX",
+      "description": "The Grid of @gears-frontx/ui-kit: blocks name a size and a height class, and the spans follow the width of the Grid's container.",
+      "indexable": false,
+      "og": {
+        "title": "Grid · FrontX",
+        "description": "The Grid of @gears-frontx/ui-kit: blocks name a size and a height class, and the spans follow the width of the Grid's container.",
+        "url": "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=catalogue;route=foundations/grid",
+        "type": "website",
+        "siteName": "FrontX · Constructor Fabric",
+        "locale": "en",
+        "image": "https://cfabric.github.io/frontx-showcase-previews/pr-18/og-image.png"
+      }
+    },
+    "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=libs": {
+      "address": "/?screen=libs",
+      "screen": "libs",
+      "route": "/",
+      "title": "Libraries",
+      "documentTitle": "Libraries · FrontX",
+      "description": "The FrontX packages with their versions and install commands, and short technical summaries of routing, microfrontends and the screen domain.",
+      "indexable": false,
+      "og": {
+        "title": "Libraries · FrontX",
+        "description": "The FrontX packages with their versions and install commands, and short technical summaries of routing, microfrontends and the screen domain.",
+        "url": "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=libs",
+        "type": "website",
+        "siteName": "FrontX · Constructor Fabric",
+        "locale": "en",
+        "image": "https://cfabric.github.io/frontx-showcase-previews/pr-18/og-image.png"
+      }
+    },
+    "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=libs;route=routing": {
+      "address": "/?screen=libs;route=routing",
+      "screen": "libs",
+      "route": "/routing",
+      "title": "Routing",
+      "documentTitle": "Routing · FrontX",
+      "description": "How FrontX addresses screens and their pages in the query string with the routing and routing-tanstack packages, and how ExtensionRouter builds a router.",
+      "indexable": false,
+      "og": {
+        "title": "Routing · FrontX",
+        "description": "How FrontX addresses screens and their pages in the query string with the routing and routing-tanstack packages, and how ExtensionRouter builds a router.",
+        "url": "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=libs;route=routing",
+        "type": "website",
+        "siteName": "FrontX · Constructor Fabric",
+        "locale": "en",
+        "image": "https://cfabric.github.io/frontx-showcase-previews/pr-18/og-image.png"
+      }
+    },
+    "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=libs;route=mfes": {
+      "address": "/?screen=libs;route=mfes",
+      "screen": "libs",
+      "route": "/mfes",
+      "title": "Microfrontends",
+      "documentTitle": "Microfrontends · FrontX",
+      "description": "The FrontX microfrontend runtime: manifests, entries, extensions, domains, the mount lifecycle, Shadow DOM isolation, the bridge, shared properties, actions.",
+      "indexable": false,
+      "og": {
+        "title": "Microfrontends · FrontX",
+        "description": "The FrontX microfrontend runtime: manifests, entries, extensions, domains, the mount lifecycle, Shadow DOM isolation, the bridge, shared properties, actions.",
+        "url": "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=libs;route=mfes",
+        "type": "website",
+        "siteName": "FrontX · Constructor Fabric",
+        "locale": "en",
+        "image": "https://cfabric.github.io/frontx-showcase-previews/pr-18/og-image.png"
+      }
+    },
+    "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=libs;route=screen-domain": {
+      "address": "/?screen=libs;route=screen-domain",
+      "screen": "libs",
+      "route": "/screen-domain",
+      "title": "Screen domain",
+      "documentTitle": "Screen domain · FrontX",
+      "description": "The screen domain of template-shell: its route key, the mount_ext action that swaps the screen on show, and the Exclusive mount strategy behind it.",
+      "indexable": false,
+      "og": {
+        "title": "Screen domain · FrontX",
+        "description": "The screen domain of template-shell: its route key, the mount_ext action that swaps the screen on show, and the Exclusive mount strategy behind it.",
+        "url": "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=libs;route=screen-domain",
+        "type": "website",
+        "siteName": "FrontX · Constructor Fabric",
+        "locale": "en",
+        "image": "https://cfabric.github.io/frontx-showcase-previews/pr-18/og-image.png"
+      }
+    },
+    "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=docs": {
+      "address": "/?screen=docs",
+      "screen": "docs",
+      "route": "/",
+      "title": "Docs",
+      "documentTitle": "Docs · FrontX",
+      "description": "FrontX documentation: run a shell with its first MFE, make a first change with a coding agent, and use the FrontX libraries on their own.",
+      "indexable": false,
+      "og": {
+        "title": "Docs · FrontX",
+        "description": "FrontX documentation: run a shell with its first MFE, make a first change with a coding agent, and use the FrontX libraries on their own.",
+        "url": "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=docs",
+        "type": "website",
+        "siteName": "FrontX · Constructor Fabric",
+        "locale": "en",
+        "image": "https://cfabric.github.io/frontx-showcase-previews/pr-18/og-image.png"
+      }
+    },
+    "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=docs;route=get-started": {
+      "address": "/?screen=docs;route=get-started",
+      "screen": "docs",
+      "route": "/get-started",
+      "title": "Get started: run a shell and its first MFE",
+      "documentTitle": "Get started: run a shell and its first MFE · FrontX",
+      "description": "Create a FrontX workspace with the FrontX CLI, apply template-shell and template-mfe, and run the host with its example screens.",
+      "indexable": false,
+      "og": {
+        "title": "Get started: run a shell and its first MFE · FrontX",
+        "description": "Create a FrontX workspace with the FrontX CLI, apply template-shell and template-mfe, and run the host with its example screens.",
+        "url": "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=docs;route=get-started",
+        "type": "website",
+        "siteName": "FrontX · Constructor Fabric",
+        "locale": "en",
+        "image": "https://cfabric.github.io/frontx-showcase-previews/pr-18/og-image.png"
+      }
+    },
+    "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=docs;route=first-change": {
+      "address": "/?screen=docs;route=first-change",
+      "screen": "docs",
+      "route": "/first-change",
+      "title": "Make your first change",
+      "documentTitle": "Make your first change · FrontX",
+      "description": "Change a FrontX screen's text in its locale file, check the package and see the result in the running shell, with a task for a coding agent.",
+      "indexable": false,
+      "og": {
+        "title": "Make your first change · FrontX",
+        "description": "Change a FrontX screen's text in its locale file, check the package and see the result in the running shell, with a task for a coding agent.",
+        "url": "https://cfabric.github.io/frontx-showcase-previews/pr-18/?screen=docs;route=first-change",
+        "type": "website",
+        "siteName": "FrontX · Constructor Fabric",
+        "locale": "en",
+        "image": "https://cfabric.github.io/frontx-showcase-previews/pr-18/og-image.png"
+      }
+    }
+  },
+  "patterns": []
+}
