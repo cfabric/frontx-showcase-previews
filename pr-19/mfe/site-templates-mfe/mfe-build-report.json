@@ -1230,13 +1230,13 @@
     "assets/index-BEDcFE4N.js:6 · import(c) · stays native"
   ],
   "stageTimings": {
-    "shared-set-resolution": 42,
+    "shared-set-resolution": 30,
     "entry-set-computation": 0,
     "rollup": 0,
     "terser": 0,
-    "cache-read": 138,
+    "cache-read": 108,
     "cache-write": 0,
-    "vite-build": 20760
+    "vite-build": 15941
   },
   "cache": {
     "hits": 113,

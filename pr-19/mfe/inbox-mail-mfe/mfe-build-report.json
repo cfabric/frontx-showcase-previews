@@ -1227,13 +1227,13 @@
     "assets/index-BEDcFE4N.js:6 · import(c) · stays native"
   ],
   "stageTimings": {
-    "shared-set-resolution": 46,
+    "shared-set-resolution": 27,
     "entry-set-computation": 0,
     "rollup": 0,
     "terser": 0,
-    "cache-read": 121,
+    "cache-read": 103,
     "cache-write": 0,
-    "vite-build": 21152
+    "vite-build": 17496
   },
   "cache": {
     "hits": 113,
