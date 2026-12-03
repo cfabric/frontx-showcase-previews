@@ -1,0 +1,1 @@
+import{useContext,createContext}from"react";const DirectionContext=createContext(void 0);function useDirection(){const t=useContext(DirectionContext);return t?.direction??"ltr"}export{DirectionContext,useDirection};

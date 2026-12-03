@@ -1,0 +1,1 @@
+import{createContext,useContext}from"react";import{NOOP}from"@base-ui/utils/empty";const FormContext=createContext({formRef:{current:{fields:new Map}},errors:{},clearErrors:NOOP,validationMode:"onSubmit",submitAttemptedRef:{current:!1}});function useFormContext(){return useContext(FormContext)}export{FormContext,useFormContext};

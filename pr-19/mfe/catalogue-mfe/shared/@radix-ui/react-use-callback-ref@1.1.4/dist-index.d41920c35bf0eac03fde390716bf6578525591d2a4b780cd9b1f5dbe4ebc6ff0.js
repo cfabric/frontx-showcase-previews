@@ -1,0 +1,1 @@
+import{useRef,useEffect,useMemo}from"react";var __defProp=Object.defineProperty,__name=(e,f)=>__defProp(e,"name",{value:f,configurable:!0});function useCallbackRef(e){const f=useRef(e);return useEffect(()=>{f.current=e}),useMemo(()=>(...e)=>f.current?.(...e),[])}__name(useCallbackRef,"useCallbackRef");export{useCallbackRef};

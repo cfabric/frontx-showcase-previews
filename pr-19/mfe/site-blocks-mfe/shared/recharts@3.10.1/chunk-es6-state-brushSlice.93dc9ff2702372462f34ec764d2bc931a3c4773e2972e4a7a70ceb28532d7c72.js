@@ -1,0 +1,2 @@
+import{createSlice}from"@reduxjs/toolkit";var initialState={x:0,y:0,width:0,height:0,padding:{top:0,right:0,bottom:0,left:0}},brushSlice=createSlice({name:"brush",initialState:initialState,reducers:{setBrushSettings:(t,e)=>null==e.payload?initialState:e.payload}}),setBrushSettings=brushSlice.actions.setBrushSettings,brushReducer=brushSlice.reducer;export{brushReducer as b,setBrushSettings as s};
+export{brushReducer as "brushReducer",setBrushSettings as "setBrushSettings"};

@@ -1,0 +1,1 @@
+import{jsx}from"react/jsx-runtime";import{cx}from"class-variance-authority";const t="_aspectRatio_1xyxw_8",a={aspectRatio:t};function f({ratio:t,className:s,style:o,...c}){return jsx("div",{style:{"--ratio":t,...o},className:cx(a.aspectRatio,s),...c})}export{f as AspectRatio};
