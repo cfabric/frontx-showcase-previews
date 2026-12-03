@@ -1,0 +1,1 @@
+import{isValidElement}from"react";import{isReactVersionAtLeast}from"./reactVersion.f558553e5cd56d87d6b0e1896e113b75842b48a5d8a5331c0ebe3e172ccf2015.js";function getReactElementRef(e){if(!isValidElement(e))return null;const t=e,r=t.props;return(isReactVersionAtLeast(19)?r?.ref:t.ref)??null}export{getReactElementRef};

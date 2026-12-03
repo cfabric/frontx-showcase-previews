@@ -1,0 +1,1 @@
+import{isLength}from"./dist-predicate-isLength.9be6173a06a21b5ef2442ceeabe883da6eef42c93582cfd2aeee72ac12e51cdb.js";function isArrayLike(e){return null!=e&&"function"!=typeof e&&isLength(e.length)}export{isArrayLike};

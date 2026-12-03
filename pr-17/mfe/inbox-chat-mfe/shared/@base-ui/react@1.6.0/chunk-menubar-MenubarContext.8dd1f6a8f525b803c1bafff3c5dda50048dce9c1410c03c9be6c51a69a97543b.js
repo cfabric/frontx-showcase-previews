@@ -1,0 +1,2 @@
+import _formatErrorMessage from"@base-ui/utils/formatErrorMessage";import{useContext,createContext}from"react";const MenubarContext=createContext(null);function useMenubarContext(e){const t=useContext(MenubarContext);if(null===t&&!e)throw new Error(_formatErrorMessage(5));return t}export{MenubarContext as M,useMenubarContext as u};
+export{MenubarContext as "MenubarContext",useMenubarContext as "useMenubarContext"};

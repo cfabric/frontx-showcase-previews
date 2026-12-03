@@ -1,0 +1,1 @@
+var ExtensionDomainImplementationFactory=class{};export{ExtensionDomainImplementationFactory};

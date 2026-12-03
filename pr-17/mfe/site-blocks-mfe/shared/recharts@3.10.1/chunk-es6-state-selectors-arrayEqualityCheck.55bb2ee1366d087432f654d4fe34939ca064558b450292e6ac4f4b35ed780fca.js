@@ -1,0 +1,2 @@
+function emptyArraysAreEqualCheck(r,e){return!(!Array.isArray(r)||!Array.isArray(e)||0!==r.length||0!==e.length)||r===e}function arrayContentsAreEqualCheck(r,e){if(r.length===e.length){for(var a=0;a<r.length;a++)if(r[a]!==e[a])return!1;return!0}return!1}export{arrayContentsAreEqualCheck as a,emptyArraysAreEqualCheck as e};
+export{arrayContentsAreEqualCheck as "arrayContentsAreEqualCheck",emptyArraysAreEqualCheck as "emptyArraysAreEqualCheck"};

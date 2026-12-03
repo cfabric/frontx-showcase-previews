@@ -1,0 +1,1 @@
+import{useState}from"react";function useCallbackRef(a,e){var r=useState(function(){return{value:a,callback:e,facade:{get current(){return r.value},set current(a){var e=r.value;e!==a&&(r.value=a,r.callback(a,e))}}}})[0];return r.callback=e,r.facade}export{useCallbackRef};

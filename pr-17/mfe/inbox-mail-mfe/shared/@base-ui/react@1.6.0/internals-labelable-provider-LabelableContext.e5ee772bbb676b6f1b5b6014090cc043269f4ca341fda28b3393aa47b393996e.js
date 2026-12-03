@@ -1,0 +1,1 @@
+import{createContext,useContext}from"react";import{NOOP}from"@base-ui/utils/empty";const LabelableContext=createContext({controlId:void 0,registerControlId:NOOP,labelId:void 0,setLabelId:NOOP,messageIds:[],setMessageIds:NOOP,getDescriptionProps:e=>e});function useLabelableContext(){return useContext(LabelableContext)}export{LabelableContext,useLabelableContext};
