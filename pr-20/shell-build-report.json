@@ -906,13 +906,13 @@
     "lodash: CommonJS package; delivered as one chunk per entry point"
   ],
   "stageTimings": {
-    "shared-set-resolution": 42,
-    "entry-set-computation": 8535,
-    "rollup": 5333,
-    "terser": 3694,
-    "cache-read": 73,
-    "cache-write": 34,
-    "vite-build": 24246
+    "shared-set-resolution": 36,
+    "entry-set-computation": 8057,
+    "rollup": 4937,
+    "terser": 3619,
+    "cache-read": 89,
+    "cache-write": 26,
+    "vite-build": 22992
   },
   "cache": {
     "hits": 105,
