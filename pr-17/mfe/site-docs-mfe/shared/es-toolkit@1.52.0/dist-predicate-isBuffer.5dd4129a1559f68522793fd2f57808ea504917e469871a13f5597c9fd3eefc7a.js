@@ -1,1 +1,0 @@
-import{g as globalThis_}from"./chunk-dist-_internal-globalThis.d864f2fb8c9594f3364e404b968b06806b5bdb79eebb6992c86cf30bb87cfda2.js";function isBuffer(f){return void 0!==globalThis_.Buffer&&globalThis_.Buffer.isBuffer(f)}export{isBuffer};

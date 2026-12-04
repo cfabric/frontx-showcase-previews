@@ -1,2 +1,0 @@
-import{jsx}from"react/jsx-runtime";import{ToggleGroup as $}from"./dist-chunks-components-toggle-group-toggle-group.8f239edeb0fd17cfd46dce8978230ccb9ba2c39817550cbd7e3d9aa03fe0006b.js";import{useContext,createContext}from"react";function c({value:t,onValueChange:o,...e}){return jsx($,{spacing:0,variant:"outline",...e,value:void 0===t?void 0:[t],onValueChange:t=>null==o?void 0:o(t[0])})}const t=createContext(void 0),a=t.Provider;function i(){return useContext(t)}export{a,c,i};
-export{c as Segment,a as DataGridLabelProvider,i as useDataGridLabel};

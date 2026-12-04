@@ -1,1 +1,0 @@
-import{createContext,useContext}from"react";const t=createContext(null),a=t.Provider;function i(){const e=useContext(t);if(!e)throw new Error("useDataGridRecord must be used within a DataGridRow");return e}export{a as DataGridRecordProvider,i as useDataGridRecord};

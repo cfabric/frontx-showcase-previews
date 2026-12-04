@@ -1,2 +1,0 @@
-import{jsx}from"react/jsx-runtime";import{cx}from"class-variance-authority";const k="_kbd_1kn07_12",d="_kbdGroup_1kn07_46",o={kbd:k,kbdGroup:d};function n({className:r,...s}){return jsx("kbd",{className:cx(o.kbd,r),...s})}function p({className:r,...s}){return jsx("kbd",{className:cx(o.kbdGroup,r),...s})}export{n as Kbd,p as KbdGroup};
-export{n as "n"};

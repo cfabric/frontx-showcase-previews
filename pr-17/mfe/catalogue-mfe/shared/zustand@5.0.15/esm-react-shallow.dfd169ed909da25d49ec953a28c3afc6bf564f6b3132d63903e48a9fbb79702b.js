@@ -1,1 +1,0 @@
-import React from"react";import{shallow}from"zustand/vanilla/shallow";function useShallow(r){const t=React.useRef(void 0);return o=>{const e=r(o);return shallow(t.current,e)?t.current:t.current=e}}export{useShallow};

@@ -1,2 +1,0 @@
-var activeCollector;function collectDomainTeardowns(o){const e=activeCollector,t=[];activeCollector=t;try{o()}finally{activeCollector=e}return t}function registerDomainTeardown(o){activeCollector?.push(o)}export{collectDomainTeardowns as c,registerDomainTeardown as r};
-export{collectDomainTeardowns as "collectDomainTeardowns",registerDomainTeardown as "registerDomainTeardown"};

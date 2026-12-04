@@ -1,2 +1,0 @@
-import{createContext,useContext}from"react";const t=Symbol("data-grid-internal"),n=createContext(null),s=n.Provider;function i(){const t=useContext(n);if(!t)throw new Error("useDataGrid must be used within a DataGrid");return t}function c(){return a().plugins.pluginContext}function a(){return i()[t]}export{a,c,i,s,t};
-export{s as DataGridProvider,i as useDataGrid,a as useDataGridContext,c as useDataGridPluginContext,t as internalContextKey};

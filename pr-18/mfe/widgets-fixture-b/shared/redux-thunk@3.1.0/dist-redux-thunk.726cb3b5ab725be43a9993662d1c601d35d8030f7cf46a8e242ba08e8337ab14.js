@@ -1,1 +1,0 @@
-function createThunkMiddleware(t){return({dispatch:e,getState:r})=>n=>a=>"function"==typeof a?a(e,r,t):n(a)}var thunk=createThunkMiddleware(),withExtraArgument=createThunkMiddleware;export{thunk,withExtraArgument};

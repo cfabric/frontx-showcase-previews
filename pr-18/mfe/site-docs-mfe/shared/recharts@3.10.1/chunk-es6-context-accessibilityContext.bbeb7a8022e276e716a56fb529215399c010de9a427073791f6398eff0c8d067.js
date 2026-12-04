@@ -1,2 +1,0 @@
-import{h as useAppSelector}from"./chunk-es6-context-PanoramaContext.a6cd24f48529c4a37b1f4b213ce5ffd65f0f7838a8904994d80c13a2757a79f9.js";var useAccessibilityLayer=()=>{var e;return null===(e=useAppSelector(e=>e.rootProps.accessibilityLayer))||void 0===e||e};export{useAccessibilityLayer as u};
-export{useAccessibilityLayer as "useAccessibilityLayer"};

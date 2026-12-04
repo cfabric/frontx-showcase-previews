@@ -1,1 +1,0 @@
-var IS_DEVELOPMENT=!1;export{IS_DEVELOPMENT};
