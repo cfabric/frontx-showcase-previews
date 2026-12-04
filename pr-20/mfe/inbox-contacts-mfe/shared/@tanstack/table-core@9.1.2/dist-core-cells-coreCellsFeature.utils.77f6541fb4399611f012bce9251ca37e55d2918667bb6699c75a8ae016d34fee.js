@@ -1,0 +1,1 @@
+function cell_getValue(e){return e.row.getValue(e.column.id)}function cell_renderValue(e){return e.getValue()??e.table.options.renderFallbackValue}function cell_getContext(e){return{table:e.table,column:e.column,row:e.row,cell:e,getValue:()=>e.getValue(),renderValue:()=>e.renderValue()}}export{cell_getContext,cell_getValue,cell_renderValue};

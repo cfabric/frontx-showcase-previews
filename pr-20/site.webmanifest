@@ -1,0 +1,28 @@
+{
+  "name": "FrontX · Constructor Fabric",
+  "short_name": "FrontX",
+  "description": "FrontX is an open-source kit for web applications built from a shell, screen microfrontends and a shared UI kit.",
+  "lang": "en",
+  "start_url": "./?screen=home",
+  "display": "browser",
+  "theme_color": "#2852ed",
+  "background_color": "#ffffff",
+  "icons": [
+    {
+      "src": "brand/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "brand/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "brand/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

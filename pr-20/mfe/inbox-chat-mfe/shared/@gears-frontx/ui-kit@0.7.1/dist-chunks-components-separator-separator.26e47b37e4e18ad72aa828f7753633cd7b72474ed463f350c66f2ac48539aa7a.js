@@ -1,0 +1,1 @@
+import{jsx}from"react/jsx-runtime";import{Separator}from"@base-ui/react/separator/Separator.mjs";import{cx}from"class-variance-authority";const a="_separator_4embg_12",s={separator:a};function c({className:a,...r}){return jsx(Separator,{className:cx(s.separator,a),...r})}export{c as Separator};

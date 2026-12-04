@@ -1,0 +1,2036 @@
+{
+  "host": "template-shell",
+  "sharedOutDir": "shared",
+  "packages": [
+    {
+      "name": "form-data",
+      "version": "4.0.6",
+      "unitMode": "single",
+      "barrelMode": "not-needed",
+      "reachableBytes": 414,
+      "totalBytes": 414,
+      "fallbackReason": "CommonJS package; delivered as one chunk per entry point"
+    },
+    {
+      "name": "axios",
+      "version": "1.14.0",
+      "unitMode": "units",
+      "barrelMode": "kept",
+      "reachableBytes": 92489,
+      "totalBytes": 92489
+    },
+    {
+      "name": "@gears-frontx/api",
+      "version": "0.3.2",
+      "unitMode": "units",
+      "barrelMode": "not-needed",
+      "reachableBytes": 126287,
+      "totalBytes": 35206
+    },
+    {
+      "name": "@sagold/json-pointer",
+      "version": "7.2.1",
+      "unitMode": "units",
+      "barrelMode": "not-needed",
+      "reachableBytes": 2376,
+      "totalBytes": 2376
+    },
+    {
+      "name": "fast-copy",
+      "version": "4.3.1",
+      "unitMode": "units",
+      "barrelMode": "not-needed",
+      "reachableBytes": 6658,
+      "totalBytes": 6658
+    },
+    {
+      "name": "fast-deep-equal",
+      "version": "3.1.3",
+      "unitMode": "single",
+      "barrelMode": "not-needed",
+      "reachableBytes": 1101,
+      "totalBytes": 1101,
+      "fallbackReason": "CommonJS package; delivered as one chunk per entry point"
+    },
+    {
+      "name": "valid-url",
+      "version": "1.0.9",
+      "unitMode": "single",
+      "barrelMode": "not-needed",
+      "reachableBytes": 1921,
+      "totalBytes": 1921,
+      "fallbackReason": "CommonJS package; delivered as one chunk per entry point"
+    },
+    {
+      "name": "json-schema-library",
+      "version": "11.6.14",
+      "unitMode": "units",
+      "barrelMode": "not-needed",
+      "reachableBytes": 130857,
+      "totalBytes": 118801
+    },
+    {
+      "name": "jsonc-parser",
+      "version": "3.3.1",
+      "unitMode": "single",
+      "barrelMode": "not-needed",
+      "reachableBytes": 21381,
+      "totalBytes": 21381
+    },
+    {
+      "name": "re2js",
+      "version": "2.9.1",
+      "unitMode": "single",
+      "barrelMode": "not-needed",
+      "reachableBytes": 165890,
+      "totalBytes": 165890
+    },
+    {
+      "name": "uuid",
+      "version": "11.1.1",
+      "unitMode": "units",
+      "barrelMode": "not-needed",
+      "reachableBytes": 17610,
+      "totalBytes": 17610
+    },
+    {
+      "name": "yaml",
+      "version": "2.9.1",
+      "unitMode": "units",
+      "barrelMode": "kept",
+      "reachableBytes": 126191,
+      "totalBytes": 126191
+    },
+    {
+      "name": "@globaltypesystem/gts-ts",
+      "version": "0.11.2",
+      "unitMode": "single",
+      "barrelMode": "not-needed",
+      "reachableBytes": 625092,
+      "totalBytes": 165491,
+      "fallbackReason": "CommonJS package; delivered as one chunk per entry point"
+    },
+    {
+      "name": "@gears-frontx/gts-plugin",
+      "version": "0.7.1",
+      "unitMode": "single",
+      "barrelMode": "kept",
+      "reachableBytes": 656456,
+      "totalBytes": 31364
+    },
+    {
+      "name": "@gears-frontx/mfes",
+      "version": "0.7.1",
+      "unitMode": "units",
+      "barrelMode": "not-needed",
+      "reachableBytes": 122561,
+      "totalBytes": 122561
+    },
+    {
+      "name": "@gears-frontx/routing",
+      "version": "0.4.1",
+      "unitMode": "units",
+      "barrelMode": "not-needed",
+      "reachableBytes": 28727,
+      "totalBytes": 28727
+    },
+    {
+      "name": "@floating-ui/utils",
+      "version": "0.2.12",
+      "unitMode": "units",
+      "barrelMode": "not-needed",
+      "reachableBytes": 6143,
+      "totalBytes": 6143
+    },
+    {
+      "name": "react",
+      "version": "19.2.4",
+      "unitMode": "units",
+      "barrelMode": "not-needed",
+      "reachableBytes": 12552,
+      "totalBytes": 12552
+    },
+    {
+      "name": "scheduler",
+      "version": "0.27.0",
+      "unitMode": "single",
+      "barrelMode": "not-needed",
+      "reachableBytes": 5418,
+      "totalBytes": 5418,
+      "fallbackReason": "CommonJS package; delivered as one chunk per entry point"
+    },
+    {
+      "name": "react-dom",
+      "version": "19.2.4",
+      "unitMode": "units",
+      "barrelMode": "not-needed",
+      "reachableBytes": 198048,
+      "totalBytes": 181204
+    },
+    {
+      "name": "reselect",
+      "version": "5.2.0",
+      "unitMode": "units",
+      "barrelMode": "not-needed",
+      "reachableBytes": 8816,
+      "totalBytes": 8816
+    },
+    {
+      "name": "use-sync-external-store",
+      "version": "1.7.0",
+      "unitMode": "units",
+      "barrelMode": "not-needed",
+      "reachableBytes": 16050,
+      "totalBytes": 4624
+    },
+    {
+      "name": "@base-ui/utils",
+      "version": "0.3.1",
+      "unitMode": "units",
+      "barrelMode": "not-needed",
+      "reachableBytes": 41535,
+      "totalBytes": 23645
+    },
+    {
+      "name": "@floating-ui/core",
+      "version": "1.8.0",
+      "unitMode": "units",
+      "barrelMode": "not-needed",
+      "reachableBytes": 14875,
+      "totalBytes": 12224
+    },
+    {
+      "name": "@floating-ui/dom",
+      "version": "1.8.0",
+      "unitMode": "units",
+      "barrelMode": "not-needed",
+      "reachableBytes": 28866,
+      "totalBytes": 10499
+    },
+    {
+      "name": "@floating-ui/react-dom",
+      "version": "2.1.9",
+      "unitMode": "units",
+      "barrelMode": "not-needed",
+      "reachableBytes": 49681,
+      "totalBytes": 4086
+    },
+    {
+      "name": "@date-fns/tz",
+      "version": "1.5.0",
+      "unitMode": "units",
+      "barrelMode": "not-needed",
+      "reachableBytes": 7823,
+      "totalBytes": 7823
+    },
+    {
+      "name": "date-fns",
+      "version": "4.4.0",
+      "unitMode": "units",
+      "barrelMode": "kept",
+      "reachableBytes": 857285,
+      "totalBytes": 857285
+    },
+    {
+      "name": "@base-ui/react",
+      "version": "1.6.0",
+      "unitMode": "units",
+      "barrelMode": "not-needed",
+      "reachableBytes": 821341,
+      "totalBytes": 744615
+    },
+    {
+      "name": "clsx",
+      "version": "2.1.1",
+      "unitMode": "units",
+      "barrelMode": "not-needed",
+      "reachableBytes": 391,
+      "totalBytes": 391
+    },
+    {
+      "name": "class-variance-authority",
+      "version": "0.7.1",
+      "unitMode": "single",
+      "barrelMode": "not-needed",
+      "reachableBytes": 1215,
+      "totalBytes": 824
+    },
+    {
+      "name": "lucide-react",
+      "version": "1.33.0",
+      "unitMode": "units",
+      "barrelMode": "not-needed",
+      "reachableBytes": 32172,
+      "totalBytes": 20746
+    },
+    {
+      "name": "react-day-picker",
+      "version": "10.0.1",
+      "unitMode": "units",
+      "barrelMode": "not-needed",
+      "reachableBytes": 124222,
+      "totalBytes": 54609
+    },
+    {
+      "name": "embla-carousel",
+      "version": "8.6.0",
+      "unitMode": "units",
+      "barrelMode": "not-needed",
+      "reachableBytes": 19256,
+      "totalBytes": 19256
+    },
+    {
+      "name": "embla-carousel-reactive-utils",
+      "version": "8.6.0",
+      "unitMode": "units",
+      "barrelMode": "not-needed",
+      "reachableBytes": 940,
+      "totalBytes": 940
+    },
+    {
+      "name": "embla-carousel-react",
+      "version": "8.6.0",
+      "unitMode": "units",
+      "barrelMode": "not-needed",
+      "reachableBytes": 32379,
+      "totalBytes": 757
+    },
+    {
+      "name": "react-redux",
+      "version": "9.3.0",
+      "unitMode": "units",
+      "barrelMode": "not-needed",
+      "reachableBytes": 25205,
+      "totalBytes": 12127
+    },
+    {
+      "name": "@standard-schema/utils",
+      "version": "0.3.0",
+      "unitMode": "single",
+      "barrelMode": "not-needed",
+      "reachableBytes": 349,
+      "totalBytes": 349
+    },
+    {
+      "name": "immer",
+      "version": "11.1.18",
+      "unitMode": "units",
+      "barrelMode": "not-needed",
+      "reachableBytes": 22464,
+      "totalBytes": 22464
+    },
+    {
+      "name": "redux",
+      "version": "5.0.1",
+      "unitMode": "units",
+      "barrelMode": "not-needed",
+      "reachableBytes": 4197,
+      "totalBytes": 4197
+    },
+    {
+      "name": "redux-thunk",
+      "version": "3.1.0",
+      "unitMode": "units",
+      "barrelMode": "not-needed",
+      "reachableBytes": 215,
+      "totalBytes": 215
+    },
+    {
+      "name": "@reduxjs/toolkit",
+      "version": "2.12.0",
+      "unitMode": "units",
+      "barrelMode": "not-needed",
+      "reachableBytes": 105973,
+      "totalBytes": 69932
+    },
+    {
+      "name": "decimal.js-light",
+      "version": "2.5.1",
+      "unitMode": "single",
+      "barrelMode": "not-needed",
+      "reachableBytes": 13210,
+      "totalBytes": 13210,
+      "fallbackReason": "CommonJS package; delivered as one chunk per entry point"
+    },
+    {
+      "name": "es-toolkit",
+      "version": "1.52.0",
+      "unitMode": "units",
+      "barrelMode": "kept",
+      "reachableBytes": 67746,
+      "totalBytes": 67746
+    },
+    {
+      "name": "eventemitter3",
+      "version": "5.0.4",
+      "unitMode": "units",
+      "barrelMode": "kept",
+      "reachableBytes": 3200,
+      "totalBytes": 3200
+    },
+    {
+      "name": "react-is",
+      "version": "19.3.1",
+      "unitMode": "single",
+      "barrelMode": "not-needed",
+      "reachableBytes": 4334,
+      "totalBytes": 4334,
+      "fallbackReason": "CommonJS package; delivered as one chunk per entry point"
+    },
+    {
+      "name": "tiny-invariant",
+      "version": "1.3.3",
+      "unitMode": "single",
+      "barrelMode": "not-needed",
+      "reachableBytes": 114,
+      "totalBytes": 114
+    },
+    {
+      "name": "d3-array",
+      "version": "3.2.5",
+      "unitMode": "single",
+      "barrelMode": "not-needed",
+      "reachableBytes": 18452,
+      "totalBytes": 18452
+    },
+    {
+      "name": "d3-color",
+      "version": "3.1.1",
+      "unitMode": "single",
+      "barrelMode": "not-needed",
+      "reachableBytes": 11538,
+      "totalBytes": 11538
+    },
+    {
+      "name": "d3-ease",
+      "version": "3.0.2",
+      "unitMode": "single",
+      "barrelMode": "not-needed",
+      "reachableBytes": 3542,
+      "totalBytes": 3542
+    },
+    {
+      "name": "d3-format",
+      "version": "3.1.3",
+      "unitMode": "single",
+      "barrelMode": "not-needed",
+      "reachableBytes": 5680,
+      "totalBytes": 5680
+    },
+    {
+      "name": "d3-interpolate",
+      "version": "3.0.2",
+      "unitMode": "single",
+      "barrelMode": "not-needed",
+      "reachableBytes": 20250,
+      "totalBytes": 8712
+    },
+    {
+      "name": "d3-path",
+      "version": "3.1.1",
+      "unitMode": "single",
+      "barrelMode": "not-needed",
+      "reachableBytes": 2681,
+      "totalBytes": 2681
+    },
+    {
+      "name": "d3-time",
+      "version": "3.1.1",
+      "unitMode": "single",
+      "barrelMode": "not-needed",
+      "reachableBytes": 25320,
+      "totalBytes": 6868
+    },
+    {
+      "name": "d3-time-format",
+      "version": "4.1.1",
+      "unitMode": "single",
+      "barrelMode": "not-needed",
+      "reachableBytes": 37669,
+      "totalBytes": 12349
+    },
+    {
+      "name": "d3-scale",
+      "version": "4.0.3",
+      "unitMode": "single",
+      "barrelMode": "not-needed",
+      "reachableBytes": 81320,
+      "totalBytes": 17721
+    },
+    {
+      "name": "d3-shape",
+      "version": "3.2.1",
+      "unitMode": "single",
+      "barrelMode": "not-needed",
+      "reachableBytes": 36122,
+      "totalBytes": 33441
+    },
+    {
+      "name": "d3-timer",
+      "version": "3.0.2",
+      "unitMode": "single",
+      "barrelMode": "not-needed",
+      "reachableBytes": 2124,
+      "totalBytes": 2124
+    },
+    {
+      "name": "victory-vendor",
+      "version": "37.4.1",
+      "unitMode": "units",
+      "barrelMode": "not-needed",
+      "reachableBytes": 117488,
+      "totalBytes": 46
+    },
+    {
+      "name": "recharts",
+      "version": "3.10.1",
+      "unitMode": "units",
+      "barrelMode": "not-needed",
+      "reachableBytes": 515285,
+      "totalBytes": 244210
+    },
+    {
+      "name": "@radix-ui/react-compose-refs",
+      "version": "1.1.5",
+      "unitMode": "single",
+      "barrelMode": "not-needed",
+      "reachableBytes": 12072,
+      "totalBytes": 646
+    },
+    {
+      "name": "@radix-ui/primitive",
+      "version": "1.1.7",
+      "unitMode": "units",
+      "barrelMode": "not-needed",
+      "reachableBytes": 1351,
+      "totalBytes": 1351
+    },
+    {
+      "name": "@radix-ui/react-context",
+      "version": "1.2.2",
+      "unitMode": "single",
+      "barrelMode": "not-needed",
+      "reachableBytes": 14560,
+      "totalBytes": 2008
+    },
+    {
+      "name": "@radix-ui/react-slot",
+      "version": "1.3.3",
+      "unitMode": "single",
+      "barrelMode": "not-needed",
+      "reachableBytes": 15257,
+      "totalBytes": 3185
+    },
+    {
+      "name": "@radix-ui/react-primitive",
+      "version": "2.1.10",
+      "unitMode": "single",
+      "barrelMode": "not-needed",
+      "reachableBytes": 22523,
+      "totalBytes": 837
+    },
+    {
+      "name": "@radix-ui/react-use-callback-ref",
+      "version": "1.1.4",
+      "unitMode": "single",
+      "barrelMode": "not-needed",
+      "reachableBytes": 11753,
+      "totalBytes": 327
+    },
+    {
+      "name": "@radix-ui/react-dismissable-layer",
+      "version": "1.1.19",
+      "unitMode": "single",
+      "barrelMode": "not-needed",
+      "reachableBytes": 31020,
+      "totalBytes": 6865
+    },
+    {
+      "name": "@radix-ui/react-focus-guards",
+      "version": "1.1.6",
+      "unitMode": "single",
+      "barrelMode": "not-needed",
+      "reachableBytes": 12467,
+      "totalBytes": 1041
+    },
+    {
+      "name": "@radix-ui/react-focus-scope",
+      "version": "1.1.16",
+      "unitMode": "single",
+      "barrelMode": "not-needed",
+      "reachableBytes": 27562,
+      "totalBytes": 4712
+    },
+    {
+      "name": "@radix-ui/react-use-layout-effect",
+      "version": "1.1.4",
+      "unitMode": "single",
+      "barrelMode": "not-needed",
+      "reachableBytes": 11571,
+      "totalBytes": 145
+    },
+    {
+      "name": "@radix-ui/react-id",
+      "version": "1.1.4",
+      "unitMode": "single",
+      "barrelMode": "not-needed",
+      "reachableBytes": 12002,
+      "totalBytes": 431
+    },
+    {
+      "name": "@radix-ui/react-portal",
+      "version": "1.1.17",
+      "unitMode": "single",
+      "barrelMode": "not-needed",
+      "reachableBytes": 23248,
+      "totalBytes": 580
+    },
+    {
+      "name": "@radix-ui/react-presence",
+      "version": "1.1.10",
+      "unitMode": "single",
+      "barrelMode": "not-needed",
+      "reachableBytes": 14809,
+      "totalBytes": 3238
+    },
+    {
+      "name": "@radix-ui/react-use-effect-event",
+      "version": "0.0.5",
+      "unitMode": "single",
+      "barrelMode": "not-needed",
+      "reachableBytes": 12325,
+      "totalBytes": 754
+    },
+    {
+      "name": "@radix-ui/react-use-controllable-state",
+      "version": "1.2.6",
+      "unitMode": "single",
+      "barrelMode": "not-needed",
+      "reachableBytes": 15091,
+      "totalBytes": 2720
+    },
+    {
+      "name": "aria-hidden",
+      "version": "1.2.6",
+      "unitMode": "single",
+      "barrelMode": "not-needed",
+      "reachableBytes": 2252,
+      "totalBytes": 2252
+    },
+    {
+      "name": "get-nonce",
+      "version": "1.0.1",
+      "unitMode": "single",
+      "barrelMode": "not-needed",
+      "reachableBytes": 188,
+      "totalBytes": 188
+    },
+    {
+      "name": "react-style-singleton",
+      "version": "2.2.3",
+      "unitMode": "units",
+      "barrelMode": "not-needed",
+      "reachableBytes": 13414,
+      "totalBytes": 1800
+    },
+    {
+      "name": "react-remove-scroll-bar",
+      "version": "2.3.8",
+      "unitMode": "units",
+      "barrelMode": "not-needed",
+      "reachableBytes": 17176,
+      "totalBytes": 3762
+    },
+    {
+      "name": "tslib",
+      "version": "2.8.1",
+      "unitMode": "units",
+      "barrelMode": "not-needed",
+      "reachableBytes": 11996,
+      "totalBytes": 11996
+    },
+    {
+      "name": "use-callback-ref",
+      "version": "1.3.3",
+      "unitMode": "units",
+      "barrelMode": "not-needed",
+      "reachableBytes": 12574,
+      "totalBytes": 1148
+    },
+    {
+      "name": "detect-node-es",
+      "version": "1.1.0",
+      "unitMode": "single",
+      "barrelMode": "not-needed",
+      "reachableBytes": 32,
+      "totalBytes": 32
+    },
+    {
+      "name": "use-sidecar",
+      "version": "1.1.3",
+      "unitMode": "single",
+      "barrelMode": "kept",
+      "reachableBytes": 26749,
+      "totalBytes": 3295
+    },
+    {
+      "name": "react-remove-scroll",
+      "version": "2.7.2",
+      "unitMode": "units",
+      "barrelMode": "not-needed",
+      "reachableBytes": 41076,
+      "totalBytes": 7429
+    },
+    {
+      "name": "@radix-ui/react-dialog",
+      "version": "1.1.23",
+      "unitMode": "single",
+      "barrelMode": "not-needed",
+      "reachableBytes": 85626,
+      "totalBytes": 7029
+    },
+    {
+      "name": "cmdk",
+      "version": "1.1.1",
+      "unitMode": "single",
+      "barrelMode": "not-needed",
+      "reachableBytes": 97955,
+      "totalBytes": 12329
+    },
+    {
+      "name": "zustand",
+      "version": "5.0.15",
+      "unitMode": "units",
+      "barrelMode": "not-needed",
+      "reachableBytes": 13382,
+      "totalBytes": 1956
+    },
+    {
+      "name": "@babel/runtime",
+      "version": "7.29.7",
+      "unitMode": "units",
+      "barrelMode": "not-needed",
+      "reachableBytes": 5278,
+      "totalBytes": 5278
+    },
+    {
+      "name": "@atlaskit/pragmatic-drag-and-drop-hitbox",
+      "version": "1.1.0",
+      "unitMode": "units",
+      "barrelMode": "not-needed",
+      "reachableBytes": 3014,
+      "totalBytes": 1460
+    },
+    {
+      "name": "bind-event-listener",
+      "version": "3.0.0",
+      "unitMode": "single",
+      "barrelMode": "not-needed",
+      "reachableBytes": 1647,
+      "totalBytes": 1647,
+      "fallbackReason": "CommonJS package; delivered as one chunk per entry point"
+    },
+    {
+      "name": "raf-schd",
+      "version": "4.0.3",
+      "unitMode": "single",
+      "barrelMode": "not-needed",
+      "reachableBytes": 292,
+      "totalBytes": 292
+    },
+    {
+      "name": "@atlaskit/pragmatic-drag-and-drop",
+      "version": "1.7.7",
+      "unitMode": "units",
+      "barrelMode": "not-needed",
+      "reachableBytes": 29198,
+      "totalBytes": 21981
+    },
+    {
+      "name": "@tanstack/store",
+      "version": "0.11.2",
+      "unitMode": "units",
+      "barrelMode": "not-needed",
+      "reachableBytes": 6589,
+      "totalBytes": 6589
+    },
+    {
+      "name": "@tanstack/table-core",
+      "version": "9.1.2",
+      "unitMode": "units",
+      "barrelMode": "not-needed",
+      "reachableBytes": 242454,
+      "totalBytes": 237011
+    },
+    {
+      "name": "@tanstack/react-store",
+      "version": "0.11.2",
+      "unitMode": "units",
+      "barrelMode": "not-needed",
+      "reachableBytes": 14800,
+      "totalBytes": 402
+    },
+    {
+      "name": "@tanstack/react-table",
+      "version": "9.1.2",
+      "unitMode": "units",
+      "barrelMode": "not-needed",
+      "reachableBytes": 110723,
+      "totalBytes": 2844
+    },
+    {
+      "name": "@shadcn/react",
+      "version": "0.3.0",
+      "unitMode": "units",
+      "barrelMode": "not-needed",
+      "reachableBytes": 50034,
+      "totalBytes": 37482
+    },
+    {
+      "name": "react-resizable-panels",
+      "version": "4.12.3",
+      "unitMode": "single",
+      "barrelMode": "not-needed",
+      "reachableBytes": 47193,
+      "totalBytes": 34641
+    },
+    {
+      "name": "@gears-frontx/ui-kit",
+      "version": "0.7.1",
+      "unitMode": "units",
+      "barrelMode": "not-needed",
+      "reachableBytes": 341671,
+      "totalBytes": 18936
+    },
+    {
+      "name": "react-hook-form",
+      "version": "7.68.0",
+      "unitMode": "units",
+      "barrelMode": "not-needed",
+      "reachableBytes": 49442,
+      "totalBytes": 38016
+    },
+    {
+      "name": "zod",
+      "version": "4.4.3",
+      "unitMode": "units",
+      "barrelMode": "kept",
+      "reachableBytes": 303915,
+      "totalBytes": 303915
+    },
+    {
+      "name": "@hookform/resolvers",
+      "version": "5.2.2",
+      "unitMode": "units",
+      "barrelMode": "not-needed",
+      "reachableBytes": 50174,
+      "totalBytes": 732
+    },
+    {
+      "name": "@tanstack/query-core",
+      "version": "5.101.4",
+      "unitMode": "units",
+      "barrelMode": "not-needed",
+      "reachableBytes": 63174,
+      "totalBytes": 63174
+    },
+    {
+      "name": "@tanstack/react-query",
+      "version": "5.101.4",
+      "unitMode": "units",
+      "barrelMode": "not-needed",
+      "reachableBytes": 62337,
+      "totalBytes": 10225
+    },
+    {
+      "name": "input-otp",
+      "version": "1.4.2",
+      "unitMode": "units",
+      "barrelMode": "not-needed",
+      "reachableBytes": 0,
+      "totalBytes": 0
+    },
+    {
+      "name": "lodash",
+      "version": "4.18.1",
+      "unitMode": "single",
+      "barrelMode": "not-needed",
+      "reachableBytes": 7905,
+      "totalBytes": 0,
+      "fallbackReason": "CommonJS package; delivered as one chunk per entry point"
+    },
+    {
+      "name": "@gears-frontx/i18n",
+      "version": "0.2.0-alpha.3",
+      "unitMode": "units",
+      "barrelMode": "not-needed",
+      "reachableBytes": 13014,
+      "totalBytes": 13014
+    },
+    {
+      "name": "@gears-frontx/state",
+      "version": "0.2.0-alpha.5",
+      "unitMode": "single",
+      "barrelMode": "kept",
+      "reachableBytes": 66963,
+      "totalBytes": 3469
+    },
+    {
+      "name": "@gears-frontx/framework",
+      "version": "0.2.0-alpha.21",
+      "unitMode": "units",
+      "barrelMode": "not-needed",
+      "reachableBytes": 369549,
+      "totalBytes": 49484
+    },
+    {
+      "name": "@gears-frontx/react",
+      "version": "0.2.0-alpha.19",
+      "unitMode": "units",
+      "barrelMode": "not-needed",
+      "reachableBytes": 335812,
+      "totalBytes": 23096
+    }
+  ],
+  "reachableBytes": 8264706,
+  "totalBytes": 4435634,
+  "fallbackReasons": [
+    "form-data: CommonJS package; delivered as one chunk per entry point",
+    "fast-deep-equal: CommonJS package; delivered as one chunk per entry point",
+    "valid-url: CommonJS package; delivered as one chunk per entry point",
+    "@globaltypesystem/gts-ts: CommonJS package; delivered as one chunk per entry point",
+    "scheduler: CommonJS package; delivered as one chunk per entry point",
+    "decimal.js-light: CommonJS package; delivered as one chunk per entry point",
+    "react-is: CommonJS package; delivered as one chunk per entry point",
+    "bind-event-listener: CommonJS package; delivered as one chunk per entry point",
+    "lodash: CommonJS package; delivered as one chunk per entry point"
+  ],
+  "stageTimings": {
+    "shared-set-resolution": 42,
+    "entry-set-computation": 8535,
+    "rollup": 5333,
+    "terser": 3694,
+    "cache-read": 73,
+    "cache-write": 34,
+    "vite-build": 24246
+  },
+  "cache": {
+    "hits": 105,
+    "misses": 5,
+    "packages": [
+      {
+        "name": "@atlaskit/pragmatic-drag-and-drop-hitbox",
+        "version": "1.1.0",
+        "outcome": "hit"
+      },
+      {
+        "name": "@atlaskit/pragmatic-drag-and-drop",
+        "version": "1.7.7",
+        "outcome": "hit"
+      },
+      {
+        "name": "@babel/runtime",
+        "version": "7.29.7",
+        "outcome": "hit"
+      },
+      {
+        "name": "@base-ui/react",
+        "version": "1.6.0",
+        "outcome": "hit"
+      },
+      {
+        "name": "@base-ui/utils",
+        "version": "0.3.1",
+        "outcome": "hit"
+      },
+      {
+        "name": "@date-fns/tz",
+        "version": "1.5.0",
+        "outcome": "hit"
+      },
+      {
+        "name": "@floating-ui/core",
+        "version": "1.8.0",
+        "outcome": "hit"
+      },
+      {
+        "name": "@floating-ui/dom",
+        "version": "1.8.0",
+        "outcome": "hit"
+      },
+      {
+        "name": "@floating-ui/react-dom",
+        "version": "2.1.9",
+        "outcome": "hit"
+      },
+      {
+        "name": "@floating-ui/utils",
+        "version": "0.2.12",
+        "outcome": "hit"
+      },
+      {
+        "name": "@gears-frontx/api",
+        "version": "0.3.2",
+        "outcome": "hit"
+      },
+      {
+        "name": "@gears-frontx/framework",
+        "version": "0.2.0-alpha.21",
+        "outcome": "hit"
+      },
+      {
+        "name": "@gears-frontx/gts-plugin",
+        "version": "0.7.1",
+        "outcome": "hit"
+      },
+      {
+        "name": "@gears-frontx/i18n",
+        "version": "0.2.0-alpha.3",
+        "outcome": "hit"
+      },
+      {
+        "name": "@gears-frontx/mfes",
+        "version": "0.7.1",
+        "outcome": "hit"
+      },
+      {
+        "name": "@gears-frontx/react",
+        "version": "0.2.0-alpha.19",
+        "outcome": "hit"
+      },
+      {
+        "name": "@gears-frontx/routing",
+        "version": "0.4.1",
+        "outcome": "hit"
+      },
+      {
+        "name": "@gears-frontx/state",
+        "version": "0.2.0-alpha.5",
+        "outcome": "hit"
+      },
+      {
+        "name": "@gears-frontx/ui-kit",
+        "version": "0.7.1",
+        "outcome": "hit"
+      },
+      {
+        "name": "@globaltypesystem/gts-ts",
+        "version": "0.11.2",
+        "outcome": "hit"
+      },
+      {
+        "name": "@hookform/resolvers",
+        "version": "5.2.2",
+        "outcome": "miss"
+      },
+      {
+        "name": "@radix-ui/primitive",
+        "version": "1.1.7",
+        "outcome": "hit"
+      },
+      {
+        "name": "@radix-ui/react-compose-refs",
+        "version": "1.1.5",
+        "outcome": "hit"
+      },
+      {
+        "name": "@radix-ui/react-context",
+        "version": "1.2.2",
+        "outcome": "hit"
+      },
+      {
+        "name": "@radix-ui/react-dialog",
+        "version": "1.1.23",
+        "outcome": "hit"
+      },
+      {
+        "name": "@radix-ui/react-dismissable-layer",
+        "version": "1.1.19",
+        "outcome": "hit"
+      },
+      {
+        "name": "@radix-ui/react-focus-guards",
+        "version": "1.1.6",
+        "outcome": "hit"
+      },
+      {
+        "name": "@radix-ui/react-focus-scope",
+        "version": "1.1.16",
+        "outcome": "hit"
+      },
+      {
+        "name": "@radix-ui/react-id",
+        "version": "1.1.4",
+        "outcome": "hit"
+      },
+      {
+        "name": "@radix-ui/react-portal",
+        "version": "1.1.17",
+        "outcome": "hit"
+      },
+      {
+        "name": "@radix-ui/react-presence",
+        "version": "1.1.10",
+        "outcome": "hit"
+      },
+      {
+        "name": "@radix-ui/react-primitive",
+        "version": "2.1.10",
+        "outcome": "hit"
+      },
+      {
+        "name": "@radix-ui/react-slot",
+        "version": "1.3.3",
+        "outcome": "hit"
+      },
+      {
+        "name": "@radix-ui/react-use-callback-ref",
+        "version": "1.1.4",
+        "outcome": "hit"
+      },
+      {
+        "name": "@radix-ui/react-use-controllable-state",
+        "version": "1.2.6",
+        "outcome": "hit"
+      },
+      {
+        "name": "@radix-ui/react-use-effect-event",
+        "version": "0.0.5",
+        "outcome": "hit"
+      },
+      {
+        "name": "@radix-ui/react-use-layout-effect",
+        "version": "1.1.4",
+        "outcome": "hit"
+      },
+      {
+        "name": "@reduxjs/toolkit",
+        "version": "2.12.0",
+        "outcome": "hit"
+      },
+      {
+        "name": "@sagold/json-pointer",
+        "version": "7.2.1",
+        "outcome": "hit"
+      },
+      {
+        "name": "@shadcn/react",
+        "version": "0.3.0",
+        "outcome": "hit"
+      },
+      {
+        "name": "@standard-schema/utils",
+        "version": "0.3.0",
+        "outcome": "hit"
+      },
+      {
+        "name": "@tanstack/query-core",
+        "version": "5.101.4",
+        "outcome": "hit"
+      },
+      {
+        "name": "@tanstack/react-query",
+        "version": "5.101.4",
+        "outcome": "hit"
+      },
+      {
+        "name": "@tanstack/react-store",
+        "version": "0.11.2",
+        "outcome": "hit"
+      },
+      {
+        "name": "@tanstack/react-table",
+        "version": "9.1.2",
+        "outcome": "hit"
+      },
+      {
+        "name": "@tanstack/store",
+        "version": "0.11.2",
+        "outcome": "hit"
+      },
+      {
+        "name": "@tanstack/table-core",
+        "version": "9.1.2",
+        "outcome": "hit"
+      },
+      {
+        "name": "aria-hidden",
+        "version": "1.2.6",
+        "outcome": "hit"
+      },
+      {
+        "name": "axios",
+        "version": "1.14.0",
+        "outcome": "hit"
+      },
+      {
+        "name": "bind-event-listener",
+        "version": "3.0.0",
+        "outcome": "hit"
+      },
+      {
+        "name": "class-variance-authority",
+        "version": "0.7.1",
+        "outcome": "hit"
+      },
+      {
+        "name": "clsx",
+        "version": "2.1.1",
+        "outcome": "hit"
+      },
+      {
+        "name": "cmdk",
+        "version": "1.1.1",
+        "outcome": "hit"
+      },
+      {
+        "name": "d3-array",
+        "version": "3.2.5",
+        "outcome": "hit"
+      },
+      {
+        "name": "d3-color",
+        "version": "3.1.1",
+        "outcome": "hit"
+      },
+      {
+        "name": "d3-ease",
+        "version": "3.0.2",
+        "outcome": "hit"
+      },
+      {
+        "name": "d3-format",
+        "version": "3.1.3",
+        "outcome": "hit"
+      },
+      {
+        "name": "d3-interpolate",
+        "version": "3.0.2",
+        "outcome": "hit"
+      },
+      {
+        "name": "d3-path",
+        "version": "3.1.1",
+        "outcome": "hit"
+      },
+      {
+        "name": "d3-scale",
+        "version": "4.0.3",
+        "outcome": "hit"
+      },
+      {
+        "name": "d3-shape",
+        "version": "3.2.1",
+        "outcome": "hit"
+      },
+      {
+        "name": "d3-time-format",
+        "version": "4.1.1",
+        "outcome": "hit"
+      },
+      {
+        "name": "d3-time",
+        "version": "3.1.1",
+        "outcome": "hit"
+      },
+      {
+        "name": "d3-timer",
+        "version": "3.0.2",
+        "outcome": "hit"
+      },
+      {
+        "name": "date-fns",
+        "version": "4.4.0",
+        "outcome": "hit"
+      },
+      {
+        "name": "decimal.js-light",
+        "version": "2.5.1",
+        "outcome": "hit"
+      },
+      {
+        "name": "detect-node-es",
+        "version": "1.1.0",
+        "outcome": "hit"
+      },
+      {
+        "name": "embla-carousel-react",
+        "version": "8.6.0",
+        "outcome": "hit"
+      },
+      {
+        "name": "embla-carousel-reactive-utils",
+        "version": "8.6.0",
+        "outcome": "hit"
+      },
+      {
+        "name": "embla-carousel",
+        "version": "8.6.0",
+        "outcome": "hit"
+      },
+      {
+        "name": "es-toolkit",
+        "version": "1.52.0",
+        "outcome": "hit"
+      },
+      {
+        "name": "eventemitter3",
+        "version": "5.0.4",
+        "outcome": "hit"
+      },
+      {
+        "name": "fast-copy",
+        "version": "4.3.1",
+        "outcome": "hit"
+      },
+      {
+        "name": "fast-deep-equal",
+        "version": "3.1.3",
+        "outcome": "hit"
+      },
+      {
+        "name": "form-data",
+        "version": "4.0.6",
+        "outcome": "hit"
+      },
+      {
+        "name": "get-nonce",
+        "version": "1.0.1",
+        "outcome": "hit"
+      },
+      {
+        "name": "immer",
+        "version": "11.1.18",
+        "outcome": "hit"
+      },
+      {
+        "name": "input-otp",
+        "version": "1.4.2",
+        "outcome": "miss"
+      },
+      {
+        "name": "json-schema-library",
+        "version": "11.6.14",
+        "outcome": "hit"
+      },
+      {
+        "name": "jsonc-parser",
+        "version": "3.3.1",
+        "outcome": "hit"
+      },
+      {
+        "name": "lodash",
+        "version": "4.18.1",
+        "outcome": "miss"
+      },
+      {
+        "name": "lucide-react",
+        "version": "1.33.0",
+        "outcome": "hit"
+      },
+      {
+        "name": "raf-schd",
+        "version": "4.0.3",
+        "outcome": "hit"
+      },
+      {
+        "name": "re2js",
+        "version": "2.9.1",
+        "outcome": "hit"
+      },
+      {
+        "name": "react-day-picker",
+        "version": "10.0.1",
+        "outcome": "hit"
+      },
+      {
+        "name": "react-dom",
+        "version": "19.2.4",
+        "outcome": "hit"
+      },
+      {
+        "name": "react-hook-form",
+        "version": "7.68.0",
+        "outcome": "miss"
+      },
+      {
+        "name": "react-is",
+        "version": "19.3.1",
+        "outcome": "hit"
+      },
+      {
+        "name": "react-redux",
+        "version": "9.3.0",
+        "outcome": "hit"
+      },
+      {
+        "name": "react-remove-scroll-bar",
+        "version": "2.3.8",
+        "outcome": "hit"
+      },
+      {
+        "name": "react-remove-scroll",
+        "version": "2.7.2",
+        "outcome": "hit"
+      },
+      {
+        "name": "react-resizable-panels",
+        "version": "4.12.3",
+        "outcome": "hit"
+      },
+      {
+        "name": "react-style-singleton",
+        "version": "2.2.3",
+        "outcome": "hit"
+      },
+      {
+        "name": "react",
+        "version": "19.2.4",
+        "outcome": "hit"
+      },
+      {
+        "name": "recharts",
+        "version": "3.10.1",
+        "outcome": "hit"
+      },
+      {
+        "name": "redux-thunk",
+        "version": "3.1.0",
+        "outcome": "hit"
+      },
+      {
+        "name": "redux",
+        "version": "5.0.1",
+        "outcome": "hit"
+      },
+      {
+        "name": "reselect",
+        "version": "5.2.0",
+        "outcome": "hit"
+      },
+      {
+        "name": "scheduler",
+        "version": "0.27.0",
+        "outcome": "hit"
+      },
+      {
+        "name": "tiny-invariant",
+        "version": "1.3.3",
+        "outcome": "hit"
+      },
+      {
+        "name": "tslib",
+        "version": "2.8.1",
+        "outcome": "hit"
+      },
+      {
+        "name": "use-callback-ref",
+        "version": "1.3.3",
+        "outcome": "hit"
+      },
+      {
+        "name": "use-sidecar",
+        "version": "1.1.3",
+        "outcome": "hit"
+      },
+      {
+        "name": "use-sync-external-store",
+        "version": "1.7.0",
+        "outcome": "hit"
+      },
+      {
+        "name": "uuid",
+        "version": "11.1.1",
+        "outcome": "hit"
+      },
+      {
+        "name": "valid-url",
+        "version": "1.0.9",
+        "outcome": "hit"
+      },
+      {
+        "name": "victory-vendor",
+        "version": "37.4.1",
+        "outcome": "hit"
+      },
+      {
+        "name": "yaml",
+        "version": "2.9.1",
+        "outcome": "hit"
+      },
+      {
+        "name": "zod",
+        "version": "4.4.3",
+        "outcome": "miss"
+      },
+      {
+        "name": "zustand",
+        "version": "5.0.15",
+        "outcome": "hit"
+      }
+    ]
+  },
+  "sharedSet": {
+    "mode": "exclude",
+    "packages": [
+      {
+        "name": "@atlaskit/pragmatic-drag-and-drop",
+        "version": "1.7.7",
+        "reachedAs": "closure"
+      },
+      {
+        "name": "@atlaskit/pragmatic-drag-and-drop-hitbox",
+        "version": "1.1.0",
+        "reachedAs": "closure"
+      },
+      {
+        "name": "@babel/runtime",
+        "version": "7.29.7",
+        "reachedAs": "closure"
+      },
+      {
+        "name": "@base-ui/react",
+        "version": "1.6.0",
+        "reachedAs": "closure"
+      },
+      {
+        "name": "@base-ui/utils",
+        "version": "0.3.1",
+        "reachedAs": "closure"
+      },
+      {
+        "name": "@date-fns/tz",
+        "version": "1.5.0",
+        "reachedAs": "closure"
+      },
+      {
+        "name": "@floating-ui/core",
+        "version": "1.8.0",
+        "reachedAs": "closure"
+      },
+      {
+        "name": "@floating-ui/dom",
+        "version": "1.8.0",
+        "reachedAs": "closure"
+      },
+      {
+        "name": "@floating-ui/react-dom",
+        "version": "2.1.9",
+        "reachedAs": "closure"
+      },
+      {
+        "name": "@floating-ui/utils",
+        "version": "0.2.12",
+        "reachedAs": "closure"
+      },
+      {
+        "name": "@gears-frontx/api",
+        "version": "0.3.2",
+        "reachedAs": "declared"
+      },
+      {
+        "name": "@gears-frontx/framework",
+        "version": "0.2.0-alpha.21",
+        "reachedAs": "workspace"
+      },
+      {
+        "name": "@gears-frontx/gts-plugin",
+        "version": "0.7.1",
+        "reachedAs": "declared"
+      },
+      {
+        "name": "@gears-frontx/i18n",
+        "version": "0.2.0-alpha.3",
+        "reachedAs": "workspace"
+      },
+      {
+        "name": "@gears-frontx/mfes",
+        "version": "0.7.1",
+        "reachedAs": "declared"
+      },
+      {
+        "name": "@gears-frontx/react",
+        "version": "0.2.0-alpha.19",
+        "reachedAs": "workspace"
+      },
+      {
+        "name": "@gears-frontx/routing",
+        "version": "0.4.1",
+        "reachedAs": "declared"
+      },
+      {
+        "name": "@gears-frontx/state",
+        "version": "0.2.0-alpha.5",
+        "reachedAs": "workspace"
+      },
+      {
+        "name": "@gears-frontx/ui-kit",
+        "version": "0.7.1",
+        "reachedAs": "declared"
+      },
+      {
+        "name": "@globaltypesystem/gts-ts",
+        "version": "0.11.2",
+        "reachedAs": "closure"
+      },
+      {
+        "name": "@hookform/resolvers",
+        "version": "5.2.2",
+        "reachedAs": "declared"
+      },
+      {
+        "name": "@radix-ui/primitive",
+        "version": "1.1.7",
+        "reachedAs": "closure"
+      },
+      {
+        "name": "@radix-ui/react-compose-refs",
+        "version": "1.1.5",
+        "reachedAs": "closure"
+      },
+      {
+        "name": "@radix-ui/react-context",
+        "version": "1.2.2",
+        "reachedAs": "closure"
+      },
+      {
+        "name": "@radix-ui/react-dialog",
+        "version": "1.1.23",
+        "reachedAs": "closure"
+      },
+      {
+        "name": "@radix-ui/react-dismissable-layer",
+        "version": "1.1.19",
+        "reachedAs": "closure"
+      },
+      {
+        "name": "@radix-ui/react-focus-guards",
+        "version": "1.1.6",
+        "reachedAs": "closure"
+      },
+      {
+        "name": "@radix-ui/react-focus-scope",
+        "version": "1.1.16",
+        "reachedAs": "closure"
+      },
+      {
+        "name": "@radix-ui/react-id",
+        "version": "1.1.4",
+        "reachedAs": "closure"
+      },
+      {
+        "name": "@radix-ui/react-portal",
+        "version": "1.1.17",
+        "reachedAs": "closure"
+      },
+      {
+        "name": "@radix-ui/react-presence",
+        "version": "1.1.10",
+        "reachedAs": "closure"
+      },
+      {
+        "name": "@radix-ui/react-primitive",
+        "version": "2.1.10",
+        "reachedAs": "closure"
+      },
+      {
+        "name": "@radix-ui/react-slot",
+        "version": "1.3.3",
+        "reachedAs": "closure"
+      },
+      {
+        "name": "@radix-ui/react-use-callback-ref",
+        "version": "1.1.4",
+        "reachedAs": "closure"
+      },
+      {
+        "name": "@radix-ui/react-use-controllable-state",
+        "version": "1.2.6",
+        "reachedAs": "closure"
+      },
+      {
+        "name": "@radix-ui/react-use-effect-event",
+        "version": "0.0.5",
+        "reachedAs": "closure"
+      },
+      {
+        "name": "@radix-ui/react-use-layout-effect",
+        "version": "1.1.4",
+        "reachedAs": "closure"
+      },
+      {
+        "name": "@reduxjs/toolkit",
+        "version": "2.12.0",
+        "reachedAs": "declared"
+      },
+      {
+        "name": "@sagold/json-pointer",
+        "version": "7.2.1",
+        "reachedAs": "closure"
+      },
+      {
+        "name": "@shadcn/react",
+        "version": "0.3.0",
+        "reachedAs": "closure"
+      },
+      {
+        "name": "@standard-schema/utils",
+        "version": "0.3.0",
+        "reachedAs": "closure"
+      },
+      {
+        "name": "@tanstack/query-core",
+        "version": "5.101.4",
+        "reachedAs": "closure"
+      },
+      {
+        "name": "@tanstack/react-query",
+        "version": "5.101.4",
+        "reachedAs": "declared"
+      },
+      {
+        "name": "@tanstack/react-store",
+        "version": "0.11.2",
+        "reachedAs": "closure"
+      },
+      {
+        "name": "@tanstack/react-table",
+        "version": "9.1.2",
+        "reachedAs": "closure"
+      },
+      {
+        "name": "@tanstack/store",
+        "version": "0.11.2",
+        "reachedAs": "closure"
+      },
+      {
+        "name": "@tanstack/table-core",
+        "version": "9.1.2",
+        "reachedAs": "closure"
+      },
+      {
+        "name": "aria-hidden",
+        "version": "1.2.6",
+        "reachedAs": "closure"
+      },
+      {
+        "name": "axios",
+        "version": "1.14.0",
+        "reachedAs": "closure"
+      },
+      {
+        "name": "bind-event-listener",
+        "version": "3.0.0",
+        "reachedAs": "closure"
+      },
+      {
+        "name": "class-variance-authority",
+        "version": "0.7.1",
+        "reachedAs": "closure"
+      },
+      {
+        "name": "clsx",
+        "version": "2.1.1",
+        "reachedAs": "closure"
+      },
+      {
+        "name": "cmdk",
+        "version": "1.1.1",
+        "reachedAs": "closure"
+      },
+      {
+        "name": "d3-array",
+        "version": "3.2.5",
+        "reachedAs": "closure"
+      },
+      {
+        "name": "d3-color",
+        "version": "3.1.1",
+        "reachedAs": "closure"
+      },
+      {
+        "name": "d3-ease",
+        "version": "3.0.2",
+        "reachedAs": "closure"
+      },
+      {
+        "name": "d3-format",
+        "version": "3.1.3",
+        "reachedAs": "closure"
+      },
+      {
+        "name": "d3-interpolate",
+        "version": "3.0.2",
+        "reachedAs": "closure"
+      },
+      {
+        "name": "d3-path",
+        "version": "3.1.1",
+        "reachedAs": "closure"
+      },
+      {
+        "name": "d3-scale",
+        "version": "4.0.3",
+        "reachedAs": "closure"
+      },
+      {
+        "name": "d3-shape",
+        "version": "3.2.1",
+        "reachedAs": "closure"
+      },
+      {
+        "name": "d3-time",
+        "version": "3.1.1",
+        "reachedAs": "closure"
+      },
+      {
+        "name": "d3-time-format",
+        "version": "4.1.1",
+        "reachedAs": "closure"
+      },
+      {
+        "name": "d3-timer",
+        "version": "3.0.2",
+        "reachedAs": "closure"
+      },
+      {
+        "name": "date-fns",
+        "version": "4.4.0",
+        "reachedAs": "declared"
+      },
+      {
+        "name": "decimal.js-light",
+        "version": "2.5.1",
+        "reachedAs": "closure"
+      },
+      {
+        "name": "detect-node-es",
+        "version": "1.1.0",
+        "reachedAs": "closure"
+      },
+      {
+        "name": "embla-carousel",
+        "version": "8.6.0",
+        "reachedAs": "closure"
+      },
+      {
+        "name": "embla-carousel-react",
+        "version": "8.6.0",
+        "reachedAs": "closure"
+      },
+      {
+        "name": "embla-carousel-reactive-utils",
+        "version": "8.6.0",
+        "reachedAs": "closure"
+      },
+      {
+        "name": "es-toolkit",
+        "version": "1.52.0",
+        "reachedAs": "closure"
+      },
+      {
+        "name": "eventemitter3",
+        "version": "5.0.4",
+        "reachedAs": "closure"
+      },
+      {
+        "name": "fast-copy",
+        "version": "4.3.1",
+        "reachedAs": "closure"
+      },
+      {
+        "name": "fast-deep-equal",
+        "version": "3.1.3",
+        "reachedAs": "closure"
+      },
+      {
+        "name": "form-data",
+        "version": "4.0.6",
+        "reachedAs": "closure"
+      },
+      {
+        "name": "get-nonce",
+        "version": "1.0.1",
+        "reachedAs": "closure"
+      },
+      {
+        "name": "immer",
+        "version": "11.1.18",
+        "reachedAs": "closure"
+      },
+      {
+        "name": "input-otp",
+        "version": "1.4.2",
+        "reachedAs": "declared"
+      },
+      {
+        "name": "json-schema-library",
+        "version": "11.6.14",
+        "reachedAs": "closure"
+      },
+      {
+        "name": "jsonc-parser",
+        "version": "3.3.1",
+        "reachedAs": "closure"
+      },
+      {
+        "name": "lodash",
+        "version": "4.18.1",
+        "reachedAs": "declared"
+      },
+      {
+        "name": "lucide-react",
+        "version": "1.33.0",
+        "reachedAs": "declared"
+      },
+      {
+        "name": "raf-schd",
+        "version": "4.0.3",
+        "reachedAs": "closure"
+      },
+      {
+        "name": "re2js",
+        "version": "2.9.1",
+        "reachedAs": "closure"
+      },
+      {
+        "name": "react",
+        "version": "19.2.4",
+        "reachedAs": "declared"
+      },
+      {
+        "name": "react-day-picker",
+        "version": "10.0.1",
+        "reachedAs": "declared"
+      },
+      {
+        "name": "react-dom",
+        "version": "19.2.4",
+        "reachedAs": "declared"
+      },
+      {
+        "name": "react-hook-form",
+        "version": "7.68.0",
+        "reachedAs": "declared"
+      },
+      {
+        "name": "react-is",
+        "version": "19.3.1",
+        "reachedAs": "closure"
+      },
+      {
+        "name": "react-redux",
+        "version": "9.3.0",
+        "reachedAs": "closure"
+      },
+      {
+        "name": "react-remove-scroll",
+        "version": "2.7.2",
+        "reachedAs": "closure"
+      },
+      {
+        "name": "react-remove-scroll-bar",
+        "version": "2.3.8",
+        "reachedAs": "closure"
+      },
+      {
+        "name": "react-resizable-panels",
+        "version": "4.12.3",
+        "reachedAs": "closure"
+      },
+      {
+        "name": "react-style-singleton",
+        "version": "2.2.3",
+        "reachedAs": "closure"
+      },
+      {
+        "name": "recharts",
+        "version": "3.10.1",
+        "reachedAs": "closure"
+      },
+      {
+        "name": "redux",
+        "version": "5.0.1",
+        "reachedAs": "closure"
+      },
+      {
+        "name": "redux-thunk",
+        "version": "3.1.0",
+        "reachedAs": "closure"
+      },
+      {
+        "name": "reselect",
+        "version": "5.2.0",
+        "reachedAs": "closure"
+      },
+      {
+        "name": "scheduler",
+        "version": "0.27.0",
+        "reachedAs": "closure"
+      },
+      {
+        "name": "tiny-invariant",
+        "version": "1.3.3",
+        "reachedAs": "closure"
+      },
+      {
+        "name": "tslib",
+        "version": "2.8.1",
+        "reachedAs": "closure"
+      },
+      {
+        "name": "use-callback-ref",
+        "version": "1.3.3",
+        "reachedAs": "closure"
+      },
+      {
+        "name": "use-sidecar",
+        "version": "1.1.3",
+        "reachedAs": "closure"
+      },
+      {
+        "name": "use-sync-external-store",
+        "version": "1.7.0",
+        "reachedAs": "closure"
+      },
+      {
+        "name": "uuid",
+        "version": "11.1.1",
+        "reachedAs": "closure"
+      },
+      {
+        "name": "valid-url",
+        "version": "1.0.9",
+        "reachedAs": "closure"
+      },
+      {
+        "name": "victory-vendor",
+        "version": "37.4.1",
+        "reachedAs": "closure"
+      },
+      {
+        "name": "yaml",
+        "version": "2.9.1",
+        "reachedAs": "closure"
+      },
+      {
+        "name": "zod",
+        "version": "4.4.3",
+        "reachedAs": "declared"
+      },
+      {
+        "name": "zustand",
+        "version": "5.0.15",
+        "reachedAs": "closure"
+      }
+    ],
+    "closureAdded": [],
+    "warnings": [
+      "\"@gears-frontx/framework\" is imported but not declared in dependencies or peerDependencies",
+      "\"@gears-frontx/i18n\" is imported but not declared in dependencies or peerDependencies",
+      "\"@gears-frontx/react\" is imported but not declared in dependencies or peerDependencies",
+      "\"@gears-frontx/state\" is imported but not declared in dependencies or peerDependencies"
+    ],
+    "estimatedDuplicateBytes": 0
+  }
+}

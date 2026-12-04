@@ -1,0 +1,2 @@
+import{M as MfeError}from"./chunk-dist-errors-MfeError.5f168d813d8f201070b5210ada9f688a118b963c9fde4660ee00a453e8295f78.js";var MfeLoadError=class extends MfeError{constructor(r,e,o){super(`Failed to load MFE '${e}': ${r}`,"MFE_LOAD_ERROR"),this.entryTypeId=e,this.cause=o,this.name="MfeLoadError"}entryTypeId;cause};export{MfeLoadError as M};
+export{MfeLoadError as "MfeLoadError"};

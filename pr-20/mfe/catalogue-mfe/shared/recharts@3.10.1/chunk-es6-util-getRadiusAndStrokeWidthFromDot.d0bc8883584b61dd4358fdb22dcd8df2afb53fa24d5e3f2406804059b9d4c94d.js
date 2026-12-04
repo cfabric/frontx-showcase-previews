@@ -1,0 +1,2 @@
+import{s as svgPropertiesNoEventsFromUnknown}from"./chunk-es6-util-svgPropertiesNoEvents.118cf7e65144d8aea99cd0b513f3b595518be5aefc9adf23c80e478443334dd9.js";function getRadiusAndStrokeWidthFromDot(r){var t=svgPropertiesNoEventsFromUnknown(r);if(null!=t){var e=t.r,o=t.strokeWidth,s=Number(e),n=Number(o);return(Number.isNaN(s)||s<0)&&(s=3),(Number.isNaN(n)||n<0)&&(n=2),{r:s,strokeWidth:n}}return{r:3,strokeWidth:2}}export{getRadiusAndStrokeWidthFromDot as g};
+export{getRadiusAndStrokeWidthFromDot as "getRadiusAndStrokeWidthFromDot"};

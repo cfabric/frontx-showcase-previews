@@ -1,0 +1,2 @@
+import{useContext,createContext}from"react";var LegendPortalContext=createContext(null),useLegendPortal=()=>useContext(LegendPortalContext);export{LegendPortalContext as L,useLegendPortal as u};
+export{LegendPortalContext as "LegendPortalContext",useLegendPortal as "useLegendPortal"};

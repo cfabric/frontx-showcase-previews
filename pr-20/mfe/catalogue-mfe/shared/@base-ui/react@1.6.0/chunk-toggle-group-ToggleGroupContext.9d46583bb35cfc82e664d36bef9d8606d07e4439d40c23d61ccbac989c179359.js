@@ -1,0 +1,2 @@
+import _formatErrorMessage from"@base-ui/utils/formatErrorMessage";import{useContext,createContext}from"react";const ToggleGroupContext=createContext(void 0);function useToggleGroupContext(o=!0){const e=useContext(ToggleGroupContext);if(void 0===e&&!o)throw new Error(_formatErrorMessage(7));return e}export{ToggleGroupContext as T,useToggleGroupContext as u};
+export{ToggleGroupContext as "ToggleGroupContext",useToggleGroupContext as "useToggleGroupContext"};

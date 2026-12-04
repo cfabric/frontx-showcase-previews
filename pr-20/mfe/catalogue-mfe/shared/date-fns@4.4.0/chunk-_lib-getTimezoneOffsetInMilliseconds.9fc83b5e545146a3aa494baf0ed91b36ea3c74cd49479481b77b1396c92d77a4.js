@@ -1,0 +1,2 @@
+import toDate from"./toDate.92b6139865e0314ac7cc295a9bd47deaf467ac4b78a7a8b6cc54817039dbf8fe.js";function getTimezoneOffsetInMilliseconds(e){const t=toDate(e),o=new Date(Date.UTC(t.getFullYear(),t.getMonth(),t.getDate(),t.getHours(),t.getMinutes(),t.getSeconds(),t.getMilliseconds()));return o.setUTCFullYear(t.getFullYear()),+e-+o}export{getTimezoneOffsetInMilliseconds as g};
+export{getTimezoneOffsetInMilliseconds as "getTimezoneOffsetInMilliseconds"};

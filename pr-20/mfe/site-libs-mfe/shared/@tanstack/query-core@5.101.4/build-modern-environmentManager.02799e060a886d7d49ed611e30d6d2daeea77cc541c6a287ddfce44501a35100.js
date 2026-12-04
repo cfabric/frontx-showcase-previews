@@ -1,0 +1,1 @@
+import{isServer}from"./build-modern-utils.778ff0baac59f8d5ea6ec41a2eeefdb5256783e2738bd3bd9312cf8c6caea9c2.js";import"./build-modern-timeoutManager.5ca6de41a45a0a2af9f5497dd2897fcffaa13ed4172972c534ae5b71381b42da.js";var environmentManager=(()=>{let e=()=>isServer;return{isServer:()=>e(),setIsServer(r){e=r}}})();export{environmentManager};

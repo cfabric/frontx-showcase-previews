@@ -1,0 +1,2 @@
+const globalThis_="object"==typeof globalThis&&globalThis||"object"==typeof window&&window||"object"==typeof self&&self||"object"==typeof global&&global||function(){return this}();export{globalThis_ as g};
+export{globalThis_ as "globalThis_"};

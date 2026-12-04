@@ -1,0 +1,1 @@
+function getStateAttributesProps(t,o){const e={};for(const n in t){const r=t[n];if(o?.hasOwnProperty(n)){const t=o[n](r);null!=t&&Object.assign(e,t);continue}!0===r?e[`data-${n.toLowerCase()}`]="":r&&(e[`data-${n.toLowerCase()}`]=r.toString())}return e}export{getStateAttributesProps};
