@@ -1212,13 +1212,13 @@
     "assets/index-BEDcFE4N.js:6 · import(c) · stays native"
   ],
   "stageTimings": {
-    "shared-set-resolution": 37,
-    "entry-set-computation": 36440,
-    "rollup": 34986,
-    "terser": 26893,
-    "cache-read": 16,
-    "cache-write": 953,
-    "vite-build": 81623
+    "shared-set-resolution": 24,
+    "entry-set-computation": 24990,
+    "rollup": 22224,
+    "terser": 17553,
+    "cache-read": 13,
+    "cache-write": 980,
+    "vite-build": 53694
   },
   "cache": {
     "hits": 27,
