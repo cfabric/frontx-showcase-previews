@@ -1212,17 +1212,17 @@
     "assets/index-BEDcFE4N.js:6 · import(c) · stays native"
   ],
   "stageTimings": {
-    "shared-set-resolution": 42,
-    "entry-set-computation": 38999,
-    "rollup": 28347,
-    "terser": 33257,
-    "cache-read": 18,
-    "cache-write": 948,
-    "vite-build": 82903
+    "shared-set-resolution": 22,
+    "entry-set-computation": 25763,
+    "rollup": 20533,
+    "terser": 16589,
+    "cache-read": 15,
+    "cache-write": 452,
+    "vite-build": 55471
   },
   "cache": {
-    "hits": 26,
-    "misses": 87,
+    "hits": 25,
+    "misses": 88,
     "packages": [
       {
         "name": "@atlaskit/pragmatic-drag-and-drop-hitbox",
@@ -1767,7 +1767,7 @@
       {
         "name": "uuid",
         "version": "11.1.1",
-        "outcome": "hit"
+        "outcome": "miss"
       },
       {
         "name": "valid-url",
