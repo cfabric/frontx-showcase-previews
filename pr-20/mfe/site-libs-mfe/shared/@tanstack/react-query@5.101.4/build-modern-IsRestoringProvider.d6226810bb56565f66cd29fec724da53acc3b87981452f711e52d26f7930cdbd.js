@@ -1,1 +1,0 @@
-import{createContext,useContext}from"react";var IsRestoringContext=createContext(!1),useIsRestoring=()=>useContext(IsRestoringContext),IsRestoringProvider=IsRestoringContext.Provider;export{IsRestoringProvider,useIsRestoring};

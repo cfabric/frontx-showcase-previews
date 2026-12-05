@@ -1,1 +1,0 @@
-import{createContext,useContext}from"react";var FrontXContext=createContext(null);function useFrontX(){const t=useContext(FrontXContext);if(!t)throw new Error("useFrontX must be used within a FrontXProvider. Wrap your application with <FrontXProvider> to access Gears FrontX features.");return t}export{FrontXContext,useFrontX};

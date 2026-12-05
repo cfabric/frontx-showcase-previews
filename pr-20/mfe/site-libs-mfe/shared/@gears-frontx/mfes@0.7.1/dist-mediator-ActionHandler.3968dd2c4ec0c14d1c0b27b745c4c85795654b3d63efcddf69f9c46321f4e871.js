@@ -1,1 +1,0 @@
-var ActionHandler=class{static fromFunction(n){return new FunctionActionHandler(n)}},FunctionActionHandler=class extends ActionHandler{constructor(n){super(),this.fn=n}fn;handleAction(n,t){return this.fn(n,t)}};export{ActionHandler};

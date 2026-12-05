@@ -1,2 +1,0 @@
-import{useSyncExternalStore}from"use-sync-external-store/shim";import{NOOP}from"@base-ui/utils/empty";function subscribe(){return NOOP}function getSnapshot(){return!1}function getServerSnapshot(){return!0}function useIsHydrating(){return useSyncExternalStore(subscribe,getSnapshot,getServerSnapshot)}export{useIsHydrating as u};
-export{useIsHydrating as "useIsHydrating"};

@@ -1,2 +1,0 @@
-var defaultRoundPrecision=4;function round(r){var e=10**(arguments.length>1&&void 0!==arguments[1]?arguments[1]:defaultRoundPrecision),n=Math.round(r*e)/e;return Object.is(n,-0)?0:n}function roundTemplateLiteral(r){for(var e=arguments.length,n=new Array(e>1?e-1:0),t=1;t<e;t++)n[t-1]=arguments[t];return r.reduce((r,e,t)=>{var o=n[t-1];return"string"==typeof o?r+o+e:void 0!==o?r+round(o)+e:r+e},"")}export{roundTemplateLiteral as a,round as r};
-export{roundTemplateLiteral as "roundTemplateLiteral",round as "round"};
