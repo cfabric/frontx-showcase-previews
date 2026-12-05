@@ -12,10 +12,11 @@ on:
         default: ""
         type: string
 
-# contents: the removal commit. pages: the build request after it, since Pages starts no build for a commit pushed with this run's own token. Reading the source repository's pull requests needs no permission here: it is public.
+# contents: the removal commit. pages: the Pages build request. deployments: reading which commit Pages serves. Reading the source repository's pull requests needs no permission here: it is public.
 permissions:
   contents: write
   pages: write
+  deployments: read
 
 concurrency:
   group: cleanup-previews
@@ -42,7 +43,7 @@ jobs:
           !/*/
         sparse-checkout-cone-mode: false
 
-    # A preview whose pull request state cannot be read is kept, and the run fails at its end, so a wrong PREVIEW_SOURCE_REPOSITORY or a failing API shows instead of leaving previews served.
+    # A preview whose pull request state cannot be read is kept, and the run fails at its end, so a wrong PREVIEW_SOURCE_REPOSITORY or a failing API shows instead of leaving previews served. A closed pull request's preview is removed only when it was built from that pull request: the commit in its pr-<N>/.preview-build, which only the publish run writes, is the pull request's head or an ancestor of it. So a pull request with the same number in another repository, a wrong PREVIEW_SOURCE_REPOSITORY, removes nothing; such a preview is kept with a warning, and the retention removes it.
     - name: Remove the previews of closed pull requests and the stale ones
       id: remove
       env:
@@ -59,23 +60,33 @@ jobs:
         git config user.email preview-bot@frontx-showcase.invalid
         removed=()
         unread=()
+        unmatched=()
         for dir in $(git ls-tree -d --name-only HEAD | grep -E '^pr-[1-9][0-9]*$' || true); do
           number="${dir#pr-}"
           changed="$(git log -1 --format=%ct -- "$dir")"
-          reason=""
           if [ -n "$changed" ] && [ "$changed" -lt "$cutoff" ]; then
             reason="older than $days days"
-          elif state="$(gh api "repos/$source/pulls/$number" --jq .state 2>/dev/null)"; then
-            if [ "$state" = closed ]; then reason="$source#$number is closed"; fi
+          elif pull="$(gh api "repos/$source/pulls/$number" --jq '"\(.state) \(.head.sha)"' 2>/dev/null)"; then
+            if [ "${pull%% *}" != closed ]; then continue; fi
+            built="$(git show "HEAD:$dir/.preview-build" 2>/dev/null | cut -d ' ' -f 1 || true)"
+            if ! printf '%s' "$built" | grep -Eq '^[0-9a-f]{40}$'; then unmatched+=("$dir"); continue; fi
+            # The head moves on when a push after the last publish built no preview; the commit is then an ancestor of the head. The compare status says so for a pull request of any length (its commit list stops at 250), and a failed comparison keeps the preview.
+            if [ "$built" != "${pull#* }" ]; then
+              relation="$(gh api "repos/$source/compare/$built...${pull#* }" --jq .status 2>/dev/null || true)"
+              if [ "$relation" != ahead ]; then unmatched+=("$dir"); continue; fi
+            fi
+            reason="$source#$number is closed"
           else
             unread+=("$dir")
             continue
           fi
-          if [ -z "$reason" ]; then continue; fi
           git rm -r -q --sparse "$dir"
           removed+=("$dir")
           echo "$dir: $reason"
         done
+        if [ "${#unmatched[@]}" -gt 0 ]; then
+          echo "::warning::kept ${unmatched[*]}: their pull requests in $source are closed, but were not built from those pull requests (their .preview-build commit is neither the pull request's head nor an ancestor of it); the retention removes them"
+        fi
         if [ "${#unread[@]}" -gt 0 ]; then
           echo "unread=${unread[*]}" >> "$GITHUB_OUTPUT"
           echo "::warning::kept ${unread[*]}: the state of their pull requests in $source could not be read"
@@ -91,13 +102,41 @@ jobs:
         echo "::error::could not push the removal after 3 attempts"
         exit 1
 
-    # Without this request the removed previews stay served until another push builds the site. A re-run requests it too: when an earlier attempt pushed the removal but its request failed, the re-run removes nothing and still owes the build.
+    # Every run checks that Pages serves, or is deploying, the current commit of its branch, and requests a build when it does not, so a removal whose build failed or was never started, in this run or an earlier one, is served by the next run at the latest. The check reads the github-pages deployments, not the legacy build records, which mark a build "errored" when a second build of the same commit cancels it. A push of this run usually starts a build by itself, so after one the run waits up to 90 seconds for its deployment before requesting another.
     - name: Request the Pages build
-      if: steps.remove.outputs.removed == 'true' || github.run_attempt != '1'
       env:
         GH_TOKEN: ${{ github.token }}
+        REMOVED: ${{ steps.remove.outputs.removed }}
       run: |
-        if ! gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" --silent; then echo "::error::the Pages build request failed, so removed previews may still be served; re-run this run to request it again"; exit 1; fi
+        set -euo pipefail
+        branch="$(gh api "repos/$GITHUB_REPOSITORY/pages" --jq .source.branch)"
+        head=""
+        # 0: a deployment of the branch's current commit is served or under way. 1: the lookup worked and found none. 2: the lookup failed, which proves nothing, so it never leads to a request. Each lookup reads the branch again, so a publish that moves it during the waits is checked by its own deployment.
+        deployed() {
+          local ids id state
+          head="$(gh api "repos/$GITHUB_REPOSITORY/commits/$branch" --jq .sha)" || return 2
+          ids="$(gh api "repos/$GITHUB_REPOSITORY/deployments?environment=github-pages&sha=$head&per_page=10" --jq '.[].id')" || return 2
+          for id in $ids; do
+            state="$(gh api "repos/$GITHUB_REPOSITORY/deployments/$id/statuses?per_page=1" --jq '.[0].state // "pending"')" || return 2
+            case "$state" in
+              success|in_progress|queued|pending) return 0 ;;
+            esac
+          done
+          return 1
+        }
+        # A failed lookup is retried; after this run's own push, so is a lookup that finds no deployment yet.
+        tries=3
+        if [ "$REMOVED" = true ]; then tries=10; fi
+        for try in $(seq "$tries"); do
+          result=0
+          deployed || result=$?
+          if [ "$result" -eq 0 ]; then echo "Pages serves or is deploying $branch at $head"; exit 0; fi
+          if [ "$result" -eq 1 ] && [ "$REMOVED" != true ]; then break; fi
+          if [ "$try" -lt "$tries" ]; then sleep 10; fi
+        done
+        if [ "$result" -eq 2 ]; then echo "::error::could not read the Pages branch or its github-pages deployments, so no build was requested; the next run checks again"; exit 1; fi
+        echo "No Pages deployment of $branch at $head is served or under way; requesting a build"
+        if ! gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" --silent; then echo "::error::the Pages build request failed, so removed previews may still be served; the next run requests it again"; exit 1; fi
 
     - name: Fail on the previews kept unchecked
       if: steps.remove.outputs.unread != ''
