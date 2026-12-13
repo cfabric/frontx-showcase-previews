@@ -1,2 +1,0 @@
-var readersByMounter=new WeakMap,MountSetLookup=class{constructor(){}static register(e,t){readersByMounter.set(e,t)}static of(e){const t=readersByMounter.get(e);if(!t)throw new Error("MountSetLookup: the mounter was never registered by the runtime.");return t()}};export{MountSetLookup as M};
-export{MountSetLookup as "MountSetLookup"};

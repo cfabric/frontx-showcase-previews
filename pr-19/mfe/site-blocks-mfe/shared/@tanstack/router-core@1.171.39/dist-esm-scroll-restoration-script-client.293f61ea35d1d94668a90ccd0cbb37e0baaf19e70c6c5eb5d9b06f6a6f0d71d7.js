@@ -1,1 +1,0 @@
-function getScrollRestorationScriptForRouter(r){return null}export{getScrollRestorationScriptForRouter};

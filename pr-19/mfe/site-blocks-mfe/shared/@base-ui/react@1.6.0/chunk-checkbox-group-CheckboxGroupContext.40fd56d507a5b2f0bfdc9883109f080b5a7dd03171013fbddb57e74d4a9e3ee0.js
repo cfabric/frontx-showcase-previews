@@ -1,2 +1,0 @@
-import _formatErrorMessage from"@base-ui/utils/formatErrorMessage";import{createContext,useContext}from"react";const CheckboxGroupContext=createContext(void 0);function useCheckboxGroupContext(o=!0){const e=useContext(CheckboxGroupContext);if(void 0===e&&!o)throw new Error(_formatErrorMessage(3));return e}export{CheckboxGroupContext as C,useCheckboxGroupContext as u};
-export{CheckboxGroupContext as "CheckboxGroupContext",useCheckboxGroupContext as "useCheckboxGroupContext"};

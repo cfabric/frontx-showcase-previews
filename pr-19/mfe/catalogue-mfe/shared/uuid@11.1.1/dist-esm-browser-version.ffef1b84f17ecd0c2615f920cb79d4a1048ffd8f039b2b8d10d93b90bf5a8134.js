@@ -1,1 +1,0 @@
-import validate from"./dist-esm-browser-validate.0e2935d29a54a8b0a3f37afbef391b6049f487d390fd4d317ec2a9bea5cab1e4.js";function version(r){if(!validate(r))throw TypeError("Invalid UUID");return parseInt(r.slice(14,15),16)}export{version as default};

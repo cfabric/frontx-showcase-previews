@@ -1,1 +1,0 @@
-var NAME_PATTERN=/^[a-z][a-z0-9-]*$/,validateName=e=>NAME_PATTERN.test(e),deriveExtensionToken=e=>{if(void 0===e)return;const a=e.startsWith("/")?e.slice(1):e;return validateName(a)?a:void 0},namesEqual=(e,a)=>e===a;export{deriveExtensionToken,namesEqual,validateName};

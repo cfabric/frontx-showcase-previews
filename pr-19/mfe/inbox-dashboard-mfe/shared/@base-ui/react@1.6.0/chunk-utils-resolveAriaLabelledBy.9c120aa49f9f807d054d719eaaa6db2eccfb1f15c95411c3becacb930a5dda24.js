@@ -1,2 +1,0 @@
-function getDefaultLabelId(e){return null==e?void 0:`${e}-label`}function resolveAriaLabelledBy(e,l){return e??l}export{getDefaultLabelId as g,resolveAriaLabelledBy as r};
-export{getDefaultLabelId as "getDefaultLabelId",resolveAriaLabelledBy as "resolveAriaLabelledBy"};

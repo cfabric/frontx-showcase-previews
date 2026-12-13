@@ -1,2 +1,0 @@
-function getClassNameFromUnknown(e){return e&&"object"==typeof e&&"className"in e&&"string"==typeof e.className?e.className:""}export{getClassNameFromUnknown as g};
-export{getClassNameFromUnknown as "getClassNameFromUnknown"};

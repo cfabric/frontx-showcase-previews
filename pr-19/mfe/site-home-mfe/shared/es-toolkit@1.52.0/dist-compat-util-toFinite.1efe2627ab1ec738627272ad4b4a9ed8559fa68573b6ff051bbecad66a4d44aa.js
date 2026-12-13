@@ -1,1 +1,0 @@
-import{toNumber}from"./dist-compat-util-toNumber.e281d2ea5d04072fe1994072e33b96e7f030da6a8c2d6e0e43832eb97f43a145.js";import"./dist-compat-predicate-isSymbol.1f7a36bc983877e659c922361c56113df247eb540cbc508e744334406f902193.js";function toFinite(t){return t?(t=toNumber(t))===1/0||t===-1/0?(t<0?-1:1)*Number.MAX_VALUE:t==t?t:0:0===t?t:0}export{toFinite};

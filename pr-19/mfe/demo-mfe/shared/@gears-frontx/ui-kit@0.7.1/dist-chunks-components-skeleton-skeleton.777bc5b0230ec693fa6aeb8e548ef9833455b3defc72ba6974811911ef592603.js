@@ -1,1 +1,0 @@
-import{jsx}from"react/jsx-runtime";import{cx}from"class-variance-authority";const e="_skeleton_vj633_15",s={skeleton:e};function f({className:e,...t}){return jsx("div",{className:cx(s.skeleton,e),...t})}export{f as Skeleton};

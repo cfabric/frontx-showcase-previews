@@ -1,2 +1,0 @@
-const IS_UNSIGNED_INTEGER=/^(?:0|[1-9]\d*)$/;function isIndex(e,r=Number.MAX_SAFE_INTEGER){switch(typeof e){case"number":return Number.isInteger(e)&&e>=0&&e<r;case"symbol":return!1;case"string":return IS_UNSIGNED_INTEGER.test(e)}}export{isIndex as i};
-export{isIndex as "isIndex"};

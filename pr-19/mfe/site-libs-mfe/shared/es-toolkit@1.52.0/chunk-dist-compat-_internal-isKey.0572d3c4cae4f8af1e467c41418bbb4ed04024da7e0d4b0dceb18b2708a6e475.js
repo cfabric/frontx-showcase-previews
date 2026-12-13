@@ -1,2 +1,0 @@
-import{isSymbol}from"./dist-compat-predicate-isSymbol.1f7a36bc983877e659c922361c56113df247eb540cbc508e744334406f902193.js";const regexIsDeepProp=/\.|\[(?:[^[\]]*|(["'])(?:(?!\1)[^\\]|\\.)*?\1)\]/,regexIsPlainProp=/^\w*$/;function isKey(e,r){return!Array.isArray(e)&&(!("number"!=typeof e&&"boolean"!=typeof e&&null!=e&&!isSymbol(e))||("string"==typeof e&&(regexIsPlainProp.test(e)||!regexIsDeepProp.test(e))||null!=r&&Object.hasOwn(r,e)))}export{isKey as i};
-export{isKey as "isKey"};

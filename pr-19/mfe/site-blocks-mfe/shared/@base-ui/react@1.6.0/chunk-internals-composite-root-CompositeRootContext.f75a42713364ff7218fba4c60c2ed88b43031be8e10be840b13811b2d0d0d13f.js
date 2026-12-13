@@ -1,2 +1,0 @@
-import _formatErrorMessage from"@base-ui/utils/formatErrorMessage";import{useContext,createContext}from"react";const CompositeRootContext=createContext(void 0);function useCompositeRootContext(o=!1){const t=useContext(CompositeRootContext);if(void 0===t&&!o)throw new Error(_formatErrorMessage(16));return t}export{CompositeRootContext as C,useCompositeRootContext as u};
-export{CompositeRootContext as "CompositeRootContext",useCompositeRootContext as "useCompositeRootContext"};

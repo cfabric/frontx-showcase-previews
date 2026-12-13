@@ -1,1 +1,0 @@
-import{useRef}from"react";import{useIsoLayoutEffect}from"@base-ui/utils/useIsoLayoutEffect";import{useStableCallback}from"@base-ui/utils/useStableCallback";function useValueChanged(e,u){const t=useRef(e),a=useStableCallback(u);useIsoLayoutEffect(()=>{t.current!==e&&a(t.current)},[e,a]),useIsoLayoutEffect(()=>{t.current=e},[e])}export{useValueChanged};

@@ -1,2 +1,0 @@
-import _formatErrorMessage from"@base-ui/utils/formatErrorMessage";import{useContext,createContext}from"react";const ToolbarRootContext=createContext(void 0);function useToolbarRootContext(o){const t=useContext(ToolbarRootContext);if(void 0===t&&!o)throw new Error(_formatErrorMessage(69));return t}export{ToolbarRootContext as T,useToolbarRootContext as u};
-export{ToolbarRootContext as "ToolbarRootContext",useToolbarRootContext as "useToolbarRootContext"};

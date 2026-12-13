@@ -1,1 +1,0 @@
-import{jsx}from"react/jsx-runtime";import{cx}from"class-variance-authority";const t="_textarea_6fj9k_6",e={textarea:t};function n({className:t,style:a,rows:r,...s}){return jsx("textarea",{rows:r,className:cx(e.textarea,t),style:null==r?a:{"--rows":r,...a},...s})}export{n as Textarea};

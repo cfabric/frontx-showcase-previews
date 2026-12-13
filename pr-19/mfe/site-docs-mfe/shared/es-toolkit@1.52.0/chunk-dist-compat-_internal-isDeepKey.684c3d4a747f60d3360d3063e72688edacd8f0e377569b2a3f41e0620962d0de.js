@@ -1,2 +1,0 @@
-const regexIsDeepProp=/\.|(\[(?:[^[\]]*|(["'])(?:(?!\2)[^\\]|\\.)*?\2)\])/;function isDeepKey(e){switch(typeof e){case"number":case"symbol":default:return!1;case"string":return""!==e&&!e.startsWith(".")&&!e.endsWith(".")&&regexIsDeepProp.test(e)}}export{isDeepKey as i};
-export{isDeepKey as "isDeepKey"};

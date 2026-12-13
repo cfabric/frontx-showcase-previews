@@ -1,1 +1,0 @@
-import{constructFrom}from"./constructFrom.d932076f0d112b99107a47467c775a4b54315fdc3d8f3ce06e7c6e8a105dc202.js";import"./constants.75653e10f67414209023474b03772c2e2b2e488d6dbf844a9078544b56c25725.js";function toDate(t,o){return constructFrom(o||t,t)}export{toDate as default,toDate};
