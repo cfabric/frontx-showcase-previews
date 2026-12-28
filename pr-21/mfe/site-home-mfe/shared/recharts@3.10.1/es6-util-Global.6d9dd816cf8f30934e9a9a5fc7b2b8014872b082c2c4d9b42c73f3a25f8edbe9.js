@@ -1,0 +1,1 @@
+var parseIsSsrByDefault=()=>!("undefined"!=typeof window&&window.document&&Boolean(window.document.createElement)&&window.setTimeout),Global={devToolsEnabled:!0,isSsr:parseIsSsrByDefault()};export{Global};

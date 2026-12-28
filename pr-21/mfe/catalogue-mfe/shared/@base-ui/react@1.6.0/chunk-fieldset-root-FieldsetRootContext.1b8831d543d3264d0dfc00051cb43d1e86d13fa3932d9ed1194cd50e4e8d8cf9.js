@@ -1,0 +1,2 @@
+import _formatErrorMessage from"@base-ui/utils/formatErrorMessage";import{useContext,createContext}from"react";const FieldsetRootContext=createContext(void 0);function useFieldsetRootContext(t=!1){const e=useContext(FieldsetRootContext);if(!e&&!t)throw new Error(_formatErrorMessage(86));return e}export{FieldsetRootContext as F,useFieldsetRootContext as u};
+export{FieldsetRootContext as "FieldsetRootContext",useFieldsetRootContext as "useFieldsetRootContext"};

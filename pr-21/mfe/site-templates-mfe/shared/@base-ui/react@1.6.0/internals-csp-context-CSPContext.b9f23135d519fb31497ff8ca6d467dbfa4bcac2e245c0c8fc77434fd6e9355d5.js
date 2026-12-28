@@ -1,0 +1,1 @@
+import{createContext,useContext}from"react";const CSPContext=createContext(void 0),DEFAULT_CSP_CONTEXT_VALUE={disableStyleElements:!1};function useCSPContext(){return useContext(CSPContext)??DEFAULT_CSP_CONTEXT_VALUE}export{CSPContext,useCSPContext};

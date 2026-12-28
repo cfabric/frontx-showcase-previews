@@ -1,0 +1,1 @@
+import isAbsoluteURL from"./lib-helpers-isAbsoluteURL.ce608d1bb133792c35a53f438b71ac32d4c80604071b4a1064948359ae6cbb68.js";import combineURLs from"./lib-helpers-combineURLs.d36abdb880ac3d2d24b31bc0c30ebb9d332bc87118da6725d1169e678a3f9364.js";function buildFullPath(e,s,l){let o=!isAbsoluteURL(s);return e&&(o||0==l)?combineURLs(e,s):s}export{buildFullPath as default};

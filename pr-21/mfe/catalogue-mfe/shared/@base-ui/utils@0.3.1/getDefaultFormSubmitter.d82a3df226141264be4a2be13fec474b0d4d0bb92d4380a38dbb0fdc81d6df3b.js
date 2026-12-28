@@ -1,0 +1,1 @@
+function getDefaultFormSubmitter(t){if(!t)return null;for(const e of t.elements){const t=e.tagName;if("BUTTON"===t||"INPUT"===t){const t=e;if("submit"===t.type)return t}}return null}export{getDefaultFormSubmitter};

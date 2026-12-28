@@ -1,0 +1,1 @@
+import*as React from"react";import{isServer}from"@tanstack/router-core/isServer";var reactUse=React.use,useLayoutEffect=isServer??"undefined"==typeof window?React.useEffect:React.useLayoutEffect;export{reactUse,useLayoutEffect};

@@ -1,0 +1,2 @@
+import{useContext,createContext}from"react";const FieldItemContext=createContext({disabled:!1});function useFieldItemContext(){return useContext(FieldItemContext)}export{FieldItemContext as F,useFieldItemContext as u};
+export{FieldItemContext as "FieldItemContext",useFieldItemContext as "useFieldItemContext"};

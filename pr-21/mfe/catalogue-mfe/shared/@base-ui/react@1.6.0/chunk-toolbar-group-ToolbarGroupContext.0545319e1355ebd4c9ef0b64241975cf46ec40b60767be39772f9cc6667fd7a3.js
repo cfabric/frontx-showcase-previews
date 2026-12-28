@@ -1,0 +1,2 @@
+import"@base-ui/utils/formatErrorMessage";import{useContext,createContext}from"react";const ToolbarGroupContext=createContext(void 0);function useToolbarGroupContext(o){return useContext(ToolbarGroupContext)}export{ToolbarGroupContext as T,useToolbarGroupContext as u};
+export{ToolbarGroupContext as "ToolbarGroupContext",useToolbarGroupContext as "useToolbarGroupContext"};

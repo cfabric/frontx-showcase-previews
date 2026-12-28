@@ -1,0 +1,1 @@
+import{shallow}from"@tanstack/store/dist/shallow.js";import{useSelector}from"@tanstack/react-store/dist/useSelector.js";function Subscribe(e){const r=useSelector(e.source,e.selector,{compare:shallow});return"function"==typeof e.children?e.children(r):e.children}export{Subscribe};

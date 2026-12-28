@@ -1,0 +1,1 @@
+import{createContext,useContext}from"react";import{legacyTheme}from"./es6-theme-legacyTheme.9e636cba7722795ebed9c407232e28fd71449656486f2c48d947f4fbc5a9b63c.js";var RechartsThemeContext=createContext(legacyTheme),RechartsThemeProvider=RechartsThemeContext.Provider,useRechartsTheme=()=>useContext(RechartsThemeContext);export{RechartsThemeProvider,useRechartsTheme};

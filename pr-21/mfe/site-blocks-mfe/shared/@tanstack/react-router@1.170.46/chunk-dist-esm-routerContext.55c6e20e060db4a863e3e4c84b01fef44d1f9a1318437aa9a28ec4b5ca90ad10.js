@@ -1,0 +1,2 @@
+import{createContext,useContext}from"react";var routerContext=createContext(null);function useRouter(t){return useContext(routerContext)}export{routerContext as r,useRouter as u};
+export{routerContext as "routerContext",useRouter as "useRouter"};

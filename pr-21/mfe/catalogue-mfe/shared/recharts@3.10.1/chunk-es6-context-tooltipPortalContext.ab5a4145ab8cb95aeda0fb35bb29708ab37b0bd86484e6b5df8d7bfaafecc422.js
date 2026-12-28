@@ -1,0 +1,2 @@
+import{createContext,useContext}from"react";var TooltipPortalContext=createContext(null),useTooltipPortal=()=>useContext(TooltipPortalContext);export{TooltipPortalContext as T,useTooltipPortal as u};
+export{TooltipPortalContext as "TooltipPortalContext",useTooltipPortal as "useTooltipPortal"};

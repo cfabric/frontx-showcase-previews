@@ -1,0 +1,2 @@
+import{useContext,createContext}from"react";const RadioGroupContext=createContext(void 0);function useRadioGroupContext(){return useContext(RadioGroupContext)}export{RadioGroupContext as R,useRadioGroupContext as u};
+export{RadioGroupContext as "RadioGroupContext",useRadioGroupContext as "useRadioGroupContext"};

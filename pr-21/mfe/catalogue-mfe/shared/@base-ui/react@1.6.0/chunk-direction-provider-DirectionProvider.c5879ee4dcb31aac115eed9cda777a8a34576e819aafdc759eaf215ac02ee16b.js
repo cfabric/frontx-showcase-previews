@@ -1,0 +1,2 @@
+import{useMemo}from"react";import{DirectionContext}from"./internals-direction-context-DirectionContext.f342708ec9e4753774ed145c54786be16a7bfe0447554bc65ee999368067a46a.js";import{jsx}from"react/jsx-runtime";const DirectionProvider=function(r){const{direction:t="ltr"}=r,e=useMemo(()=>({direction:t}),[t]);return jsx(DirectionContext.Provider,{value:e,children:r.children})};export{DirectionProvider as D};
+export{DirectionProvider as "DirectionProvider"};

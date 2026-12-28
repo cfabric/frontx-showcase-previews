@@ -1,0 +1,1 @@
+import{createContext,useContext}from"react";var MfeContext=createContext(null);function useMfeContext(){const e=useContext(MfeContext);if(!e)throw new Error("useMfeContext must be used within a MfeProvider. This hook can only be used inside MFE components.");return e}export{MfeContext,useMfeContext};

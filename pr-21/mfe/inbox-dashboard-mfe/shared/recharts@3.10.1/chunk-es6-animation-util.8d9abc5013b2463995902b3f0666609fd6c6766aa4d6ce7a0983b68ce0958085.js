@@ -1,0 +1,2 @@
+var getDashCase=a=>a.replace(/([A-Z])/g,a=>"-".concat(a.toLowerCase())),getTransitionVal=(a,t,e)=>a.map(a=>"".concat(getDashCase(a)," ").concat(t,"ms ").concat(e)).join(",");export{getTransitionVal as g};
+export{getTransitionVal as "getTransitionVal"};

@@ -1,0 +1,2 @@
+import{constructFrom}from"./constructFrom.d932076f0d112b99107a47467c775a4b54315fdc3d8f3ce06e7c6e8a105dc202.js";function normalizeDates(o,...t){const n=constructFrom.bind(null,o||t.find(o=>"object"==typeof o));return t.map(n)}export{normalizeDates as n};
+export{normalizeDates as "normalizeDates"};

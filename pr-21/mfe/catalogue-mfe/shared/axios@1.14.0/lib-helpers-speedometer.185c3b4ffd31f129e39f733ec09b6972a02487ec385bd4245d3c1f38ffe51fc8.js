@@ -1,0 +1,1 @@
+function speedometer(e,t){e=e||10;const r=new Array(e),n=new Array(e);let o,u=0,a=0;return t=void 0!==t?t:1e3,function(d){const s=Date.now(),c=n[a];o||(o=s),r[u]=d,n[u]=s;let f=a,i=0;for(;f!==u;)i+=r[f++],f%=e;if(u=(u+1)%e,u===a&&(a=(a+1)%e),s-o<t)return;const l=c&&s-c;return l?Math.round(1e3*i/l):void 0}}export{speedometer as default};

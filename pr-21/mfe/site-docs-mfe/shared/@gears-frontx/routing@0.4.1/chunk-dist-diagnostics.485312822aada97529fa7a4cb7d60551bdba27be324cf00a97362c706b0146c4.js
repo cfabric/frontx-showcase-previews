@@ -1,0 +1,2 @@
+var REENTRANT_ROUND_LIMIT=100;function reportRoutingDefect(o,r){const e=`[@gears-frontx/routing] ${o}`;void 0===r?console.error(e):console.error(e,r)}export{REENTRANT_ROUND_LIMIT as R,reportRoutingDefect as r};
+export{REENTRANT_ROUND_LIMIT as "REENTRANT_ROUND_LIMIT",reportRoutingDefect as "reportRoutingDefect"};

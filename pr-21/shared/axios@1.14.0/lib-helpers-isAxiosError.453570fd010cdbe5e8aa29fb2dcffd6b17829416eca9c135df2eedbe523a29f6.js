@@ -1,0 +1,1 @@
+import utils from"./lib-utils.9d6fdd130bc39b55fdff9be904a77e734b49a107448f3584605a7cc4035560ea.js";import"./lib-helpers-bind.a78b3f4f9a68efc1b543e625cbdd28d1096e027ea287ed49114451358380a1ac.js";function isAxiosError(r){return utils.isObject(r)&&!0===r.isAxiosError}export{isAxiosError as default};

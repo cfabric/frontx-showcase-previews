@@ -1,0 +1,1 @@
+var zeroRightClassName="right-scroll-bar-position",fullWidthClassName="width-before-scroll-bar",noScrollbarsClassName="with-scroll-bars-hidden",removedBarSizeVariable="--removed-body-scroll-bar-size";export{fullWidthClassName,noScrollbarsClassName,removedBarSizeVariable,zeroRightClassName};

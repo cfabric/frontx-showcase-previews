@@ -1,0 +1,1 @@
+import{useRef,useState,useCallback}from"react";function useControlled({controlled:e,default:t,name:u,state:l="value"}){const{current:o}=useRef(void 0!==e),[a,r]=useState(t);return[o?e:a,useCallback(e=>{o||r(e)},[])]}export{useControlled};

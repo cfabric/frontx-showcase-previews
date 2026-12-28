@@ -1,0 +1,1 @@
+import{useRef,useCallback}from"react";function useEnhancedClickHandler(e){const n=useRef(""),r=useCallback(r=>{r.defaultPrevented||(n.current=r.pointerType,e(r,r.pointerType))},[e]);return{onClick:useCallback(r=>{0!==r.detail?(e(r,"pointerType"in r?r.pointerType:n.current),n.current=""):e(r,"keyboard")},[e]),onPointerDown:r}}export{useEnhancedClickHandler};
