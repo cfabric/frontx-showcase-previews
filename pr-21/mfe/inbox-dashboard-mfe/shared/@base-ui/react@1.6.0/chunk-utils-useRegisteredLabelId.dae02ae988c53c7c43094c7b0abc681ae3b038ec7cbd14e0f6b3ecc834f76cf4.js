@@ -1,2 +1,0 @@
-import{useIsoLayoutEffect}from"@base-ui/utils/useIsoLayoutEffect";import{useBaseUiId}from"./internals-useBaseUiId.1b4fa06d4796a5ed14233f8c6276ea94aff02bd8c43bfbf0325dc9e34109259c.js";function useRegisteredLabelId(e,s){const t=useBaseUiId(e);return useIsoLayoutEffect(()=>(s(t),()=>{s(void 0)}),[t,s]),t}export{useRegisteredLabelId as u};
-export{useRegisteredLabelId as "useRegisteredLabelId"};

@@ -1,2 +1,0 @@
-import{useContext}from"react";import{I as IsDrawerContext,u as useRenderDialogRoot}from"./chunk-dialog-close-DialogClose.6eb93ba565860479637576f2184acf20e2b2067c15b47336df71cebb1d0a4319.js";function DialogRoot(o){const e=useContext(IsDrawerContext)?"drawer":"dialog";return useRenderDialogRoot(o,e)}export{DialogRoot as D};
-export{DialogRoot as "DialogRoot"};

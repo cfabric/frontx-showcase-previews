@@ -1,1 +1,0 @@
-import{MfeContext}from"./dist-mfe-MfeContext.eefe52e23925a1745dd7f469010aa4cfe5c9564d997a67c3259508c634d6bc5e.js";import{jsx}from"react/jsx-runtime";import"react";var MfeProvider=({value:e,children:r})=>jsx(MfeContext.Provider,{value:e,children:r});export{MfeProvider};

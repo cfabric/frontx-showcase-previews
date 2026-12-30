@@ -1,1 +1,0 @@
-import{createContext,useContext}from"react";const dayPickerContext=createContext(void 0);function useDayPicker(){const e=useContext(dayPickerContext);if(void 0===e)throw new Error("useDayPicker() must be used within a custom component.");return e}export{dayPickerContext,useDayPicker};

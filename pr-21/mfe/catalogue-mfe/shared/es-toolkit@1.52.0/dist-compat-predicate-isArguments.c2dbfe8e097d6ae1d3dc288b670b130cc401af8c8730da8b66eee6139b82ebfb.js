@@ -1,1 +1,0 @@
-import{g as getTag}from"./chunk-dist-compat-_internal-getTag.456bda61309f488dfd7f11d7e640abb8ae9b29323d09473ea3ab64e93c08197e.js";function isArguments(t){return null!==t&&"object"==typeof t&&"[object Arguments]"===getTag(t)}export{isArguments};

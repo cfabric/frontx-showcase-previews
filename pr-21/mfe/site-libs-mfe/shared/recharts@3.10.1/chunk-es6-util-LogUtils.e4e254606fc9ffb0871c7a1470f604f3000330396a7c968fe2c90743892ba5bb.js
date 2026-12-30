@@ -1,2 +1,0 @@
-var warn=function(e,n){for(var r=arguments.length,o=new Array(r>2?r-2:0),a=2;a<r;a++)o[a-2]=arguments[a];if("undefined"!=typeof console&&console.warn&&(void 0===n&&console.warn("LogUtils requires an error message argument"),!e))if(void 0===n)console.warn("Minified exception occurred; use the non-minified dev environment for the full error message and additional helpful warnings.");else{var i=0;console.warn(n.replace(/%s/g,()=>o[i++]))}};export{warn as w};
-export{warn as "warn"};

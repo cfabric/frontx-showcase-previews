@@ -1,1 +1,0 @@
-import{useEffect}from"react";import{stylesheetSingleton}from"./dist-es2015-singleton.495952a10a450c81e1faf1c989c07ea123d3b2043e5e86b5483655918488a9d1.js";import"get-nonce";var styleHookSingleton=function(){var e=stylesheetSingleton();return function(t,n){useEffect(function(){return e.add(t),function(){e.remove()}},[t&&n])}};export{styleHookSingleton};

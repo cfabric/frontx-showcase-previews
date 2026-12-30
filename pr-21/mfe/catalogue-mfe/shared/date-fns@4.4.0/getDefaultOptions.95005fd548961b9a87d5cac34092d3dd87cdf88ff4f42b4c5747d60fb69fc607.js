@@ -1,1 +1,0 @@
-import{g as getDefaultOptions$1}from"./chunk-_lib-defaultOptions.a4a85e3686494e1416fa7ea1c511484d39724449e5e0cca5f6496045384207fe.js";function getDefaultOptions(){return Object.assign({},getDefaultOptions$1())}export{getDefaultOptions as default,getDefaultOptions};

@@ -1,1 +1,0 @@
-import{isReactVersionAtLeast}from"./reactVersion.f558553e5cd56d87d6b0e1896e113b75842b48a5d8a5331c0ebe3e172ccf2015.js";import"react";function inertValue(e){return isReactVersionAtLeast(19)?e:e?"true":void 0}export{inertValue};

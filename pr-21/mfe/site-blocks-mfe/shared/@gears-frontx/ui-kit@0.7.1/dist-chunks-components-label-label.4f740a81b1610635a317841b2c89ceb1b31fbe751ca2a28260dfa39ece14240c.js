@@ -1,1 +1,0 @@
-import{jsx}from"react/jsx-runtime";import{cx}from"class-variance-authority";const l="_label_1ww19_10",e={label:l};function f({className:a,...l}){return jsx("label",{className:cx(e.label,a),...l})}export{f as Label};

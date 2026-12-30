@@ -1,2 +1,0 @@
-import{F as FloatingRootStore,P as PopupTriggerMap}from"./chunk-floating-ui-react-components-FloatingPortal.6181357ce0aaf3fce64b3a82bc8d622f45fd3123b11c4f6363db3f61adc167f4.js";function getEmptyRootContext(){return new FloatingRootStore({open:!1,transitionStatus:void 0,floatingElement:null,referenceElement:null,triggerElements:new PopupTriggerMap,floatingId:void 0,syncOnly:!1,nested:!1,onOpenChange:void 0})}export{getEmptyRootContext as g};
-export{getEmptyRootContext as "getEmptyRootContext"};

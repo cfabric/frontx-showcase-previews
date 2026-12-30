@@ -1,2 +1,0 @@
-let defaultOptions={};function getDefaultOptions(){return defaultOptions}function setDefaultOptions(t){defaultOptions=t}export{getDefaultOptions as g,setDefaultOptions as s};
-export{getDefaultOptions as "getDefaultOptions",setDefaultOptions as "setDefaultOptions"};

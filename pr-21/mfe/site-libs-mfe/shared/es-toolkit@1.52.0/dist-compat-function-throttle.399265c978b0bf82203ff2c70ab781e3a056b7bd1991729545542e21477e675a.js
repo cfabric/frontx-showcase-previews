@@ -1,1 +1,0 @@
-import{debounce}from"./dist-compat-function-debounce.0ffdf12404f79e80480802fe1874526d26826f59717342951f72bea5b3ac1b4e.js";import"./dist-function-debounce.03cf7c171b50dcdf380d42671c596a0ec2bb593362349d7b85c06419bfd71079.js";function throttle(t,e=0,n={}){const{leading:o=!0,trailing:i=!0}=n;return debounce(t,e,{leading:o,maxWait:e,trailing:i})}export{throttle};

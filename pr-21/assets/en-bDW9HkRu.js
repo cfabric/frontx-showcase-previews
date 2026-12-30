@@ -1,1 +1,0 @@
-const e={title:"This screen could not be loaded",description:"Check the connection and try again.",retry:"Retry"},n={expand:"Expand menu",collapse:"Collapse menu",close:"Close menu"},o={user:"User",language:"Language",signOut:"Sign out"},a={close:"Close"},s={loadFailed:e,menu:n,header:o,modal:a};export{s as default,o as header,e as loadFailed,n as menu,a as modal};

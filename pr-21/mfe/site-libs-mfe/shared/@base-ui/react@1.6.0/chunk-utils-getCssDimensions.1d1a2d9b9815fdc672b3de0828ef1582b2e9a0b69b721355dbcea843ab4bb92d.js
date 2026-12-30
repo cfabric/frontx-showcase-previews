@@ -1,2 +1,0 @@
-import{round}from"@floating-ui/utils";import{getComputedStyle,isHTMLElement}from"@floating-ui/utils/dom";function getCssDimensions(t){const e=getComputedStyle(t);let o=parseFloat(e.width)||0,i=parseFloat(e.height)||0;const s=isHTMLElement(t),n=s?t.offsetWidth:o,r=s?t.offsetHeight:i;return(round(o)!==n||round(i)!==r)&&(o=n,i=r),{width:o,height:i}}export{getCssDimensions as g};
-export{getCssDimensions as "getCssDimensions"};

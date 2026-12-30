@@ -1,2 +1,0 @@
-function isWellBehavedNumber(e){return Number.isFinite(e)}function isPositiveNumber(e){return"number"==typeof e&&e>0&&Number.isFinite(e)}export{isPositiveNumber as a,isWellBehavedNumber as i};
-export{isPositiveNumber as "isPositiveNumber",isWellBehavedNumber as "isWellBehavedNumber"};

@@ -1,2 +1,0 @@
-import{n as normalizeDates}from"./chunk-_lib-normalizeDates.7316abaeaf1b70acac173cfcbb89ac81cb689fb598d6b8da44bf2666624dff2d.js";function normalizeInterval(n,a){const[e,r]=normalizeDates(n,a.start,a.end);return{start:e,end:r}}export{normalizeInterval as n};
-export{normalizeInterval as "normalizeInterval"};
